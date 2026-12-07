@@ -1,0 +1,1553 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>معمل الفيزياء | تجارب تفاعلية بالعربي</title>
+<meta name="description" content="معمل فيزياء تفاعلي بالعربي: البندول، قانون أوم، مقاومة السلك، قانون هوك، أرخميدس، العدسات والمرايا، والمستوى المائل. غيّر القيم وشوف الفيزياء بتتغير.">
+<meta name="theme-color" content="#07090a">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="googlebot" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07090a;--ink:#f1f5f4;--mut:#94a5a3;--dim:#5f7270;--teal:#2f8f83;--teal2:#3fb3a4;--mint:#7ee8d6;--gold:#e0a800;--gold2:#f6d98b;--line:rgba(255,255,255,.09);--glass:rgba(255,255,255,.045)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);overflow-x:clip}
+body{font-family:"Noto Kufi Arabic",system-ui,"Segoe UI",Tahoma,Arial,sans-serif;color:var(--ink);line-height:1.7;-webkit-text-size-adjust:100%;
+ background:radial-gradient(60% 35% at 50% 0,rgba(47,143,131,.28),transparent 70%),radial-gradient(40% 25% at 90% 5%,rgba(224,168,0,.10),transparent 70%),var(--bg);min-height:100vh}
+.wrap{max-width:560px;margin:0 auto;padding:0 14px 40px}
+header{padding:22px 2px 8px}
+.logo{width:56px;height:56px;border-radius:16px;display:block;margin-bottom:10px;box-shadow:0 6px 24px rgba(47,143,131,.35)}
+.kick{font-size:12px;letter-spacing:.12em;color:var(--teal2);font-weight:700;margin:0}
+h1{margin:2px 0 0;font-size:30px;font-weight:900;background:linear-gradient(180deg,#fff 30%,#bcd5d1);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.3}
+.sub{color:var(--mut);font-size:13.5px;margin:2px 0 0}
+nav{position:sticky;top:0;z-index:5;margin:10px -14px 12px;padding:8px 14px;background:rgba(7,9,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:none;font:inherit;font-size:13px;font-weight:700;color:var(--mut);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+.chd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}.chd h2{margin:0}
+.how{font:inherit;font-size:12px;font-weight:700;color:#04110f;background:linear-gradient(135deg,var(--mint),var(--teal2));border:0;border-radius:999px;padding:7px 12px;cursor:pointer;white-space:nowrap;flex:none}
+.vb{position:fixed;inset:0;background:rgba(0,0,0,.93);display:flex;align-items:center;justify-content:center;z-index:60;padding:12px}
+.vbi{width:100%;max-width:420px;display:flex;flex-direction:column;gap:10px;align-items:center}
+.vbi video{width:100%;max-height:80vh;border-radius:14px;background:#000}
+.vx{font:inherit;font-size:13px;font-weight:700;color:#04110f;background:linear-gradient(135deg,var(--gold2),var(--gold));border:0;border-radius:999px;padding:8px 18px;cursor:pointer}
+nav button.on{color:#04110f;background:linear-gradient(135deg,var(--mint),var(--teal2));border-color:transparent}
+.card{background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:14px;margin-bottom:12px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.card h2{margin:0 0 6px;font-size:17px;font-weight:900;color:var(--gold2)}
+canvas{width:100%;display:block;border-radius:14px;background:linear-gradient(180deg,#0c1415,#091011);border:1px solid var(--line);touch-action:none}
+.ctl{margin:12px 0 0}
+.ctl .row{display:flex;justify-content:space-between;align-items:baseline;font-size:13.5px;color:var(--mut)}
+.ctl .row b{color:var(--mint);font-weight:700;direction:ltr;unicode-bidi:isolate}
+input[type=range]{width:100%;height:34px;margin:2px 0 0;background:transparent;direction:ltr;-webkit-appearance:none;appearance:none}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--teal),var(--teal2))}
+input[type=range]::-moz-range-track{height:6px;border-radius:6px;background:linear-gradient(90deg,var(--teal),var(--teal2))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-10px;border-radius:50%;background:#fff;border:3px solid var(--teal2);box-shadow:0 2px 10px rgba(0,0,0,.5)}
+input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:#fff;border:3px solid var(--teal2)}
+select{width:100%;font:inherit;font-size:14px;color:var(--ink);background:#0f1819;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:4px}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.btns button{flex:1;min-width:110px;font:inherit;font-size:14px;font-weight:700;color:var(--ink);background:rgba(63,179,164,.16);border:1px solid rgba(63,179,164,.45);border-radius:12px;padding:11px 10px;cursor:pointer}
+.btns button:active{transform:scale(.97)}
+.reads{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rd{background:rgba(0,0,0,.28);border:1px solid var(--line);border-radius:14px;padding:9px 12px}
+.rd small{display:block;color:var(--mut);font-size:12px}
+.rd b{font-size:18px;font-weight:700;color:var(--mint);direction:ltr;unicode-bidi:isolate;display:inline-block}
+.rd b.t{font-size:15px;color:var(--gold2)}html[dir=rtl] .rd b.t{direction:rtl}
+.rd span{font-size:12px;color:var(--mut);margin-inline-start:4px}
+.warn{color:#ff9d8a!important}
+.ex p{margin:6px 0;color:#d4dfdd;font-size:14.5px}
+.formula{direction:ltr;text-align:center;font-family:"Cambria Math","Times New Roman",serif;font-size:19px;background:rgba(0,0,0,.3);border:1px dashed rgba(126,232,214,.35);border-radius:12px;padding:8px;margin:8px 0;color:var(--mint);unicode-bidi:isolate}
+.try{border-inline-start:3px solid var(--gold);padding:2px 10px;color:var(--gold2);font-size:14px;margin-top:10px}
+footer{color:var(--dim);font-size:12px;text-align:center;margin-top:18px}
+.me{display:flex;align-items:center;gap:14px}
+.me img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid var(--teal2);box-shadow:0 6px 24px rgba(47,143,131,.35);flex:none}
+.me h2{margin:0 0 8px;font-size:20px}
+.wa{display:inline-flex;gap:8px;align-items:center;text-decoration:none;color:#04110f;background:linear-gradient(135deg,var(--mint),var(--teal2));border-radius:12px;padding:9px 14px;font-weight:700;font-size:14px}
+.wa{padding:10px 22px}
+.top{padding-top:18px}.hero{margin-bottom:0;padding-top:32px}.hero p{margin:10px 0 0;color:#d4dfdd;font-size:14.5px}.hero .me{margin-bottom:2px}header{padding-top:16px!important}
+.me h2[dir=ltr]{text-align:start;font-size:18px;letter-spacing:.02em;font-family:system-ui,"Segoe UI",Arial,sans-serif;font-weight:800}
+.fb{position:absolute;top:12px;left:12px;z-index:20;font:inherit;font-size:12.5px;font-weight:700;color:#04110f;background:linear-gradient(135deg,var(--gold2),var(--gold));border:0;border-radius:999px;padding:8px 14px;box-shadow:0 6px 22px rgba(0,0,0,.45);cursor:pointer;display:none}
+.fb.on{display:block}
+.fm{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center}
+.fm.on{display:flex}
+.fm form{width:100%;max-width:560px;background:#0c1314;border:1px solid var(--line);border-radius:22px 22px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom))}
+.fm h3{margin:0 0 10px;font-size:17px;color:var(--gold2)}
+.fm label{display:block;font-size:13px;color:var(--mut);margin-top:10px}
+.fm textarea,.fm input{width:100%;font:inherit;font-size:15px;color:var(--ink);background:#0f1819;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:4px}
+.fm textarea{min-height:110px;resize:vertical}
+.fm .msg{min-height:22px;margin-top:10px;font-size:14px}
+.fm .ok{color:var(--mint)}.fm .er{color:#ff9d8a}
+.fm .row2{display:flex;gap:8px;margin-top:10px}
+.fm .row2 button{flex:1;font:inherit;font-size:15px;font-weight:700;border-radius:12px;padding:11px;cursor:pointer;border:1px solid rgba(63,179,164,.45);color:var(--ink);background:rgba(63,179,164,.16)}
+.fm .row2 button.pri{color:#04110f;background:linear-gradient(135deg,var(--mint),var(--teal2));border-color:transparent}
+.fm .row2 button:disabled{opacity:.55}
+.lang{display:flex;direction:ltr;gap:6px;justify-content:flex-end;margin-bottom:12px}.lang button{font:inherit;font-size:12.5px;font-weight:700;color:var(--mut);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:5px 14px;cursor:pointer}.lang button.on{color:#04110f;background:linear-gradient(135deg,var(--mint),var(--teal2));border-color:transparent}
+#gate{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:18px;background:radial-gradient(60% 40% at 50% 0,rgba(47,143,131,.30),transparent 70%),#07090a}
+html.gated #gate{display:flex}html.gated .wrap,html.gated .fb,html.gated .fm{display:none!important}
+#gate form{width:100%;max-width:420px;background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:22px 18px}
+#gate h2{margin:0 0 4px;font-size:24px;font-weight:900;color:var(--gold2)}
+#gate p{margin:4px 0 14px;color:var(--mut);font-size:14px}
+#gate input{width:100%;font:inherit;font-size:17px;color:var(--ink);background:#0f1819;border:1px solid var(--line);border-radius:14px;padding:13px 14px}
+#gate button.go{width:100%;margin-top:12px;font:inherit;font-size:16px;font-weight:700;color:#04110f;background:linear-gradient(135deg,var(--mint),var(--teal2));border:0;border-radius:14px;padding:13px;cursor:pointer}
+#gate .er{min-height:20px;margin-top:8px;font-size:13.5px;color:#ff9d8a}
+.langq{margin-top:14px;text-align:center}.langq p{margin:0 0 9px;color:#d4dfdd;font-size:13.5px}.langq .lang{justify-content:center;margin-bottom:0}
+#gate .glr{display:flex;direction:ltr;justify-content:flex-end;gap:6px;margin-bottom:14px}
+#gate .glr button{font:inherit;font-size:12.5px;font-weight:700;color:var(--mut);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:5px 14px;cursor:pointer}
+#gate .glr button.on{color:#04110f;background:linear-gradient(135deg,var(--mint),var(--teal2));border-color:transparent}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><section class="card hero">
+<div class="me"><img src="2-me.jpg" alt="ali_zidan" width="96" height="96"><div class="who"><h2 dir="ltr">ali_zidan</h2></div></div>
+<p data-t="hero">تجارب المعمل الأساسية بس، كل واحدة بشرح عربي وقانونها جنبها.</p>
+</section>
+<div class="langq"><div class="lang" id="lang"><button type="button" data-l="ar">عربي</button><button type="button" data-l="en">English</button></div></div>
+</div>
+<header>
+<p class="kick">PHYSICS LAB</p>
+<h1 data-t="h1">معمل الفيزياء</h1>
+<p class="sub" data-t="sub">تجارب بتتعمل في المعمل فعلاً. غيّر القيم وشوف النتيجة قدامك.</p>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+<script>
+/* عنوان استقبال الرسائل: فاضي = الزر مخفي */
+(function(){
+'use strict';
+var AR='0123456789',PI=Math.PI;
+function f(n,d){if(d==null)d=1;if(!isFinite(n))return '∞';return n.toFixed(d).replace(/\d/g,function(x){return AR[x]}).replace('.','.').replace('-','−')}
+function fa(n){var a=Math.abs(n);return a>=100?f(n,0):a>=10?f(n,1):a>=1?f(n,2):a>=0.01?f(n,3):f(n,4)}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+var lang='ar';try{lang=localStorage.getItem('plang')==='en'?'en':'ar'}catch(e){}
+function tr(a,e){return lang==='en'?e:a}
+function L(v){return Array.isArray(v)?v[lang==='en'?1:0]:v}
+var TEAL='#3fb3a4',MINT='#7ee8d6',GOLD='#e0a800',GOLD2='#f6d98b',MUT='#94a5a3',INK='#f1f5f4';
+
+function grid(c,W,H){c.strokeStyle='rgba(255,255,255,.035)';c.lineWidth=1;c.beginPath();for(var x=0;x<W;x+=32){c.moveTo(x,0);c.lineTo(x,H)}for(var y=0;y<H;y+=32){c.moveTo(0,y);c.lineTo(W,y)}c.stroke()}
+function txt(c,s,x,y,col,size,al){c.direction=(lang==='ar'&&/^[\u0600-\u06FF]/.test(s))?'rtl':'ltr';c.fillStyle=col||MUT;c.font=(size||12)+'px "Noto Kufi Arabic",system-ui,sans-serif';c.textAlign=al||'center';c.fillText(s,x,y)}
+function arrow(c,x1,y1,x2,y2,col,w){c.strokeStyle=col;c.fillStyle=col;c.lineWidth=w||2;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke();var a=Math.atan2(y2-y1,x2-x1);c.beginPath();c.moveTo(x2,y2);c.lineTo(x2-9*Math.cos(a-.4),y2-9*Math.sin(a-.4));c.lineTo(x2-9*Math.cos(a+.4),y2-9*Math.sin(a+.4));c.closePath();c.fill()}
+function coil(c,x1,y1,x2,y2,n,amp){var dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L,px=-uy,py=ux;c.beginPath();c.moveTo(x1,y1);for(var i=0;i<n*2;i++){var t=(i+.5)/(n*2),s=(i%2?-1:1)*amp;c.lineTo(x1+dx*t+px*s,y1+dy*t+py*s)}c.lineTo(x2,y2);c.stroke()}
+
+/* ================= التجارب ================= */
+var EXPL={"pendulum": {"ar": ["<p>البندول البسيط كتلة صغيرة معلّقة في خيط خفيف. لو زاوية الإزاحة صغيرة (أقل من 15° تقريباً) الزمن الدوري ما بيعتمدش على الكتلة ولا على سعة الاهتزاز، بيعتمد على الطول وعلى الجاذبية بس.</p><div class=\"formula\">T = 2π √(L / g)</div><p>في المعمل بنقيس T لطول معروف، وبعدين نحسب عجلة الجاذبية:</p><div class=\"formula\">g = 4π² L / T²</div>", "جرّب زاوية 60° وشوف g المحسوبة بتبعد عن القيمة الصح. القانون بيشتغل كويس بس مع الزوايا الصغيرة. وجرّب القمر: نفس الطول والزمن الدوري بيكبر."], "en": ["<p>A simple pendulum is a small mass hung from a light string. For small release angles (below about 15°) the period does not depend on the mass or on the amplitude. It depends only on the length and on g.</p><div class=\"formula\">T = 2π √(L / g)</div><p>In the lab, measure T for a known length, then calculate the acceleration due to gravity:</p><div class=\"formula\">g = 4π² L / T²</div>", "Release the bob from 60° and compare the calculated g with the true value. The formula only holds for small angles. Then try the Moon: same length, longer period."]}, "ohm": {"ar": ["<p>لما نغيّر فرق الجهد على مقاومة ثابتة، التيار بيزيد بنفس النسبة. العلاقة بين V و I خط مستقيم بيعدّي بنقطة الأصل. ميل الخط (I على V) بيساوي 1/R، يعني المقاومة هي مقلوب الميل.</p><div class=\"formula\">V = I · R   ⇒   R = V / I</div><div class=\"formula\">P = V · I = I² R</div><p>في المعمل بنسجّل كذا قراءة لـ V و I ونرسمها، وبعدين نحسب R من الميل.</p>", "اضغط «سجّل قراءة» على كذا جهد مختلف، وبعدين غيّر المقاومة وكرّر. النقط دايماً بتطلع على خط مستقيم."], "en": ["<p>For a fixed resistance, the current is directly proportional to the potential difference. The graph of I against V is a straight line through the origin. Its slope is 1/R, so the resistance is the reciprocal of the slope.</p><div class=\"formula\">V = I · R   ⇒   R = V / I</div><div class=\"formula\">P = V · I = I² R</div><p>In the lab, record several pairs of V and I, plot them, and find R from the slope.</p>", "Press \"Record reading\" at several different voltages, then change the resistance and repeat. The points always fall on a straight line."]}, "wire": {"ar": ["<p>مقاومة السلك بتزيد مع طوله، وبتقل لما يتخن، وبتختلف من مادة للتانية. المعامل ρ (مقاومية المادة) هو اللي بيفرّق بين النحاس والنيكروم.</p><div class=\"formula\">R = ρ · L / A</div><div class=\"formula\">A = π d² / 4</div><p>ضاعف الطول تضاعف المقاومة. ضاعف القطر تقل المقاومة للربع، لأن المساحة بتتناسب مع مربع القطر.</p>", "ثبّت المادة وضاعف الطول، وبعدين ضاعف القطر. وقارن النحاس بالنيكروم على نفس السلك."], "en": ["<p>The resistance of a wire grows with its length, falls as the wire gets thicker, and depends on the material through its resistivity ρ. This is what separates copper from nichrome.</p><div class=\"formula\">R = ρ · L / A</div><div class=\"formula\">A = π d² / 4</div><p>Doubling the length doubles R. Doubling the diameter cuts R to a quarter, because the cross-sectional area is proportional to the square of the diameter.</p>", "Keep the material fixed, double the length, then double the diameter. Then compare copper with nichrome on the same wire."]}, "hooke": {"ar": ["<p>النابض المرن بيستطيل بنسبة مباشرة مع القوة المؤثرة عليه، طالما ما عدّيناش حد المرونة. الثابت k بيقيس صلابة النابض.</p><div class=\"formula\">F = k · x</div><p>لما نعلّق كتلة، قوة النابض بتتزن مع الوزن عند الاتزان:</p><div class=\"formula\">k x = m g   ⇒   x = m g / k</div><p>ولو سحبنا الكتلة وسيبناها بتتذبذب بزمن دوري:</p><div class=\"formula\">T = 2π √(m / k)</div>", "حمّل الأوزان تصاعدي: 50 ثم 100 ثم 200 ثم 500، وسجّل الطول بعد كل وزن. بعدين نزّلهم تنازلي: 500 ثم 200 ثم 100 ثم 50، وسجّل الطول تاني. k بيطلع من ميل الرسم. وبعدين اسحب الكتلة لتحت وسيبها وابدأ التوقيت عشان تطلع g."], "en": ["<p>A spring stretches in direct proportion to the force applied to it, as long as the elastic limit is not exceeded. The constant k measures the stiffness of the spring.</p><div class=\"formula\">F = k · x</div><p>For a hanging mass, the spring force balances the weight at equilibrium:</p><div class=\"formula\">k x = m g   ⇒   x = m g / k</div><p>If the mass is pulled down and released, it oscillates with period:</p><div class=\"formula\">T = 2π √(m / k)</div>", "Load upwards: 50, then 100, then 200, then 500, recording the length after each weight. Then unload downwards: 500, then 200, then 100, then 50, recording the length again. k comes from the slope. Then pull the mass down, let go, and start the timer to get g."]}, "archimedes": {"ar": ["<p>أي جسم مغمور في سائل بيتعرّض لقوة دفع لفوق، بتساوي وزن السائل اللي الجسم أزاحه. لو الجسم أخف من السائل (كثافته أقل) بيطفو ويفضل جزء منه بس مغمور. لو أتقل بيغوص.</p><div class=\"formula\">F<sub>b</sub> = ρ<sub>liquid</sub> · V<sub>sub</sub> · g</div><div class=\"formula\">Apparent weight = mg − F<sub>b</sub></div><p>وللطفو: الجزء المغمور من الجسم بيساوي نسبة الكثافتين:</p><div class=\"formula\">V<sub>sub</sub> / V = ρ<sub>object</sub> / ρ<sub>liquid</sub></div>", "علّق الحديد في الميزان واقرأ وزنه، وبعدين نزّله في الماء بالراحة وشوف قراءة الميزان بتنقص. اضغط «أفلت الجسم» وشوفه بيغوص. وبعدين جرّب نفس الحديد في الزئبق."], "en": ["<p>An object in a fluid feels an upward buoyant force equal to the weight of the fluid it displaces. If the object is less dense than the liquid, it floats with only part of it submerged. If it is denser, it sinks.</p><div class=\"formula\">F<sub>b</sub> = ρ<sub>liquid</sub> · V<sub>sub</sub> · g</div><div class=\"formula\">Apparent weight = mg − F<sub>b</sub></div><p>For a floating object, the submerged fraction equals the ratio of the two densities:</p><div class=\"formula\">V<sub>sub</sub> / V = ρ<sub>object</sub> / ρ<sub>liquid</sub></div>", "Hang the iron on the scale and read its weight, then lower it slowly into the water and watch the scale reading fall. Press «Let go» and watch it sink. Then try the same iron in mercury."]}, "optics": {"ar": ["<p>العدسة المحدبة بتجمّع الأشعة، والمقعرة بتفرّقها. المرآة المقعرة بتجمّع والمحدبة بتفرّق. نرسم شعاعين من قمة الجسم: شعاع موازي للمحور بيمرّ بالبؤرة بعد الانكسار أو الانعكاس، وشعاع بيعدّي بمركز العدسة (أو المرآة). مكان تقاطعهم هو الصورة.</p><div class=\"formula\">1/f = 1/u + 1/v</div><div class=\"formula\">m = − v / u</div><p>إشارة m السالبة معناها صورة مقلوبة. v موجبة معناها صورة حقيقية (تتجمع على شاشة). في العدسة المقعرة والمرآة المحدبة f بتتحسب سالبة والصورة تقديرية دايماً.</p>", "في العدسة المحدبة حرّك الجسم من بعيد لحد ما يعدّي البؤرة. الصورة بتكبر وبعدين بتتحول لتقديرية معتدلة. دي فكرة العدسة المكبّرة."], "en": ["<p>A convex lens converges light and a concave lens diverges it. A concave mirror converges and a convex mirror diverges. Draw two rays from the top of the object: one parallel to the axis, which passes through the focus after refraction or reflection, and one through the centre of the lens (or mirror). The image forms where they meet.</p><div class=\"formula\">1/f = 1/u + 1/v</div><div class=\"formula\">m = − v / u</div><p>A negative m means an inverted image. A positive v means a real image, one that can be caught on a screen. For the concave lens and the convex mirror, f is taken as negative and the image is always virtual.</p>", "With the convex lens, move the object from far away past the focal point. The image grows, then becomes a virtual upright image. That is how a magnifying glass works."]}, "incline": {"ar": ["<p>وزن الجسم بيتحلل لمركبتين: مركبة موازية للمستوى بتسحبه لتحت، ومركبة عمودية بتتزن مع قوة رد فعل المستوى. الاحتكاك بيعاكس الحركة وبيتناسب مع القوة العمودية.</p><div class=\"formula\">F<sub>∥</sub> = m g sin θ     N = m g cos θ     f = μ N</div><div class=\"formula\">a = g (sin θ − μ cos θ)</div><p>الكتلة بتتلغي من المعادلة، يعني العجلة ما بتعتمدش عليها. الجسم بيتحرك بس لو tan θ أكبر من μ.</p>", "ارفع طرف المستوى بصباعك، وحط الجسم فوق وسيبه. زوّد الزاوية بالراحة لحد ما يبدأ يتحرك لوحده، والزاوية دي بتديك معامل الاحتكاك."], "en": ["<p>The weight splits into a component parallel to the plane, which pulls the block down the slope, and a component perpendicular to it, which is balanced by the normal reaction. Friction opposes the motion and is proportional to the normal force.</p><div class=\"formula\">F<sub>∥</sub> = m g sin θ     N = m g cos θ     f = μ N</div><div class=\"formula\">a = g (sin θ − μ cos θ)</div><p>The mass cancels out, so the acceleration does not depend on it. The block slides only if tan θ is greater than μ.</p>", "Lift the end of the ramp with your finger and put the block on it. Raise the angle slowly until the block starts to slide on its own, and read the coefficient of friction from that angle."]}};
+var S={};
+var EXPS=[];
+
+/* ---- 1. البندول: اسحب الكرة وسيبها، ووقّت 20 ذبذبة ---- */
+var PD_G=9.81, pdG=null;
+function pdSlope(s){var xs=[],ys=[],i;
+ for(i=0;i<s.rows.length;i++){var r=s.rows[i];if(r.L&&r.T2){xs.push(r.L);ys.push(r.T2)}}
+ if(xs.length<2)return null;var n=xs.length,sx=0,sy=0,sxx=0,sxy=0;
+ for(i=0;i<n;i++){sx+=xs[i];sy+=ys[i];sxx+=xs[i]*xs[i];sxy+=xs[i]*ys[i]}
+ var den=n*sxx-sx*sx;if(Math.abs(den)<1e-9)return null;var sl=(n*sxy-sx*sy)/den;return sl>0?sl:null}
+EXPS.push({id:'pendulum',name:['البندول البسيط','Simple Pendulum'],ratio:1.15,
+ ctl:[
+  {id:'L',label:['طول الخيط','String length'],min:.2,max:2,step:.05,val:1,unit:['م','m'],d:2},
+  {id:'g',label:['مكان التجربة','Location'],type:'select',opts:[[['الأرض (9.81)','Earth (9.81)'],9.81],[['القمر (1.62)','Moon (1.62)'],1.62],[['المريخ (3.71)','Mars (3.71)'],3.71],[['المشتري (24.8)','Jupiter (24.8)'],24.8]],val:9.81}],
+ btns:[[['سجّل القراءة','Record reading'],'rec'],[['ابدأ التوقيت','Start timing'],'tim'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(!s.rows){s.rows=[];s.th=0;s.w=0;s.t=0;s.t20=0;s.timer=null;s.drag=null;s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.rows=[];s.th=0;s.w=0;s.t=0;s.t20=0;s.timer=null;s.drag=null;s.hint='';return}
+  if(a==='tim'){s.timer={c:0,t0:null,clock:0,prev:null,on:true};s.t20=0;s.hint=tr('سيب الكرة تتذبذب، العدّاد شغال.','Let the bob swing, the counter is running.');return}
+  if(a==='rec'){
+   if(!s.t20){s.hint=tr('وقّت 20 ذبذبة الأول.','Time 20 swings first.');return}
+   var T=s.t20/20;
+   s.rows.push({L:p.L,T20:s.t20,T:T,T2:T*T});
+   if(s.rows.length>4)s.rows.shift();
+   s.hint='';return}
+ },
+ step:function(s,p,dt){
+  var n=12,h=dt/n,i;
+  if(!s.drag){
+   for(i=0;i<n;i++){var a=-(p.g/p.L)*Math.sin(s.th)-0.02*s.w;s.w+=a*h;s.th+=s.w*h}
+   s.t+=dt;
+   if(s.timer&&s.timer.on){s.timer.clock+=dt;
+    var pr=s.timer.prev==null?s.th:s.timer.prev;
+    if(pr<=0&&s.th>0){s.timer.c++;if(s.timer.c===1)s.timer.t0=s.timer.clock;
+     if(s.timer.c===21){s.t20=s.timer.clock-s.timer.t0;s.timer.on=false}}
+    s.timer.prev=s.th}}
+ },
+ reads:function(s,p){var sl=pdSlope(s),gv=sl?4*PI*PI/sl:null,T=s.t20?s.t20/20:null;
+  return [[tr('طول الخيط L','String length L'),f(p.L,2),tr('م','m')],
+   [tr('الزمن الدوري T','Period T'),T==null?'...':f(T,3),tr('ث','s')],
+   [tr('T²','T²'),T==null?'...':f(T*T,3),tr('ث²','s²')],
+   [tr('g من الرسم','g from the graph'),gv==null?'...':f(gv,2),tr('م/ث²','m/s²')],
+   [tr('عدد الذبذبات','Oscillations counted'),f(s.timer?Math.max(0,Math.min(20,s.timer.c-(s.timer.c>0?1:0))):0,0),'']]},
+ touch:{
+  down:function(s,p,x,y){var g=pdG;if(!g)return;
+   if(Math.hypot(x-g.bx,y-g.by)<34){s.drag={k:'bob'};s.timer=null;s.t20=0;return}},
+  move:function(s,p,x,y){var g=pdG;if(!s.drag||!g)return;
+   var a=Math.atan2(x-g.px,y-g.py);s.th=Math.max(-1.05,Math.min(1.05,a));s.w=0;s.t=0},
+  up:function(s,p,x,y){if(!s.drag)return;s.drag=null;s.w=0;s.t=0},
+  cancel:function(s,p){s.drag=null}
+ },
+ draw:function(c,W,H,s,p){var px=W/2,py=26,sc=(H-195)/2.05,Lp=p.L*sc;
+  var bx=px+Math.sin(s.th)*Lp,by=py+Math.cos(s.th)*Lp;pdG={px:px,py:py,bx:bx,by:by,Lp:Lp};
+  grid(c,W,H);
+  c.strokeStyle='rgba(255,255,255,.12)';c.setLineDash([4,5]);c.beginPath();c.moveTo(px,py);c.lineTo(px,py+Lp+26);c.stroke();c.setLineDash([]);
+  c.strokeStyle='rgba(126,232,214,.35)';c.lineWidth=1.5;c.beginPath();c.arc(px,py,Lp*.55,PI/2-0.26,PI/2+0.26);c.stroke();
+  txt(c,'15°',px+Math.sin(0.26)*Lp*.55+6,py+Math.cos(0.26)*Lp*.55,MUT,9,'left');
+  txt(c,'-15°',px-Math.sin(0.26)*Lp*.55-6,py+Math.cos(0.26)*Lp*.55,MUT,9,'right');
+  c.fillStyle='#2a3a3a';c.fillRect(px-46,py-10,92,9);
+  c.strokeStyle='#cfe0dd';c.lineWidth=2;c.beginPath();c.moveTo(px,py);c.lineTo(bx,by);c.stroke();
+  var g2=c.createRadialGradient(bx-4,by-4,2,bx,by,15);g2.addColorStop(0,GOLD2);g2.addColorStop(1,GOLD);
+  c.fillStyle=g2;c.beginPath();c.arc(bx,by,14,0,7);c.fill();
+  if(s.drag){c.strokeStyle=MINT;c.lineWidth=2;c.beginPath();c.arc(bx,by,19,0,7);c.stroke()}
+  txt(c,'L = '+f(p.L,2)+tr(' م',' m'),10,py-10,MUT,11,'left');
+  txt(c,'θ = '+f(Math.abs(s.th*180/PI),0)+'°',10,py+6,Math.abs(s.th)>0.26?'#ff9d8a':MUT,11,'left');
+  if(Math.abs(s.th)>0.26)txt(c,tr('الزاوية كبيرة، القانون بيشتغل مع الزوايا الصغيرة','Large angle, the formula needs a small angle'),W/2,py+30,'#ff9d8a',tr(9.5,9));
+  var tx=W*.04,tw2=W*.92,ty2=H-142,rh=15,cols=[tx+tw2*.14,tx+tw2*.42,tx+tw2*.66,tx+tw2*.88];
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty2,tw2,rh*5);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty2,tw2,rh*5);
+  var hd=['L (m)','T20 (s)','T (s)','T² (s²)'];
+  for(var i2=0;i2<4;i2++)txt(c,hd[i2],cols[i2],ty2+rh*.72,MUT,9,'center');
+  for(var j=0;j<4;j++){var r=s.rows[j],yy=ty2+rh*(j+1.72);
+   txt(c,r?f(r.L,2):'-',cols[0],yy,r?INK:MUT,9.5,'center');
+   txt(c,r?f(r.T20,2):'-',cols[1],yy,r?INK:MUT,9.5,'center');
+   txt(c,r?f(r.T,3):'-',cols[2],yy,r?INK:MUT,9.5,'center');
+   txt(c,r?f(r.T2,3):'-',cols[3],yy,r?MINT:MUT,9.5,'center')}
+  txt(c,tr('اسحب الكرة لزاوية صغيرة وسيبها، وبعدين ابدأ التوقيت','Drag the bob to a small angle, let go, then start the timing'),W/2,ty2-12,MUT,tr(9.5,9));
+  if(s.hint)txt(c,s.hint,W/2,H-52,'#ff9d8a',tr(9.5,9));
+  txt(c,tr('ساعة التوقيت: ','Stopwatch: ')+f(s.timer?s.timer.clock:0,1)+tr(' ث',' s'),W-10,H-14,MINT,11,'right');
+  txt(c,'T = 2π √(L/g)',W/2,H-14,GOLD2,11);
+ },
+ });
+
+/* ---- 2. قانون أوم ---- */
+EXPS.push({id:'ohm',name:['قانون أوم',"Ohm's Law"],ratio:1.1,
+ ctl:[
+  {id:'V',label:['فرق الجهد (البطارية)','Potential difference (battery)'],min:0,max:12,step:.5,val:6,unit:['فولت','V'],d:1},
+  {id:'R',label:['المقاومة','Resistance'],min:10,max:100,step:5,val:30,unit:['أوم','Ω'],d:0}],
+ btns:[[['سجّل قراءة','Record reading'],'rec'],[['امسح القراءات','Clear readings'],'clr']],
+ reset:function(s,p){s.ph=0;if(!s.pts)s.pts=[]},
+ act:function(s,p,a){if(a==='rec'){if(p.V>0)s.pts.push({V:p.V,I:p.V/p.R});if(s.pts.length>12)s.pts.shift()}if(a==='clr')s.pts=[]},
+ step:function(s,p,dt){s.ph+=dt*(p.V/p.R)*260},
+ reads:function(s,p){var I=p.V/p.R,est='...';if(s.pts.length>=2){var a=0,b=0;s.pts.forEach(function(q){a+=q.V*q.V;b+=q.V*q.I});est=f(a/b,1)}
+  return [[tr('التيار (I)','Current (I)'),I<1?f(I*1000,0):f(I,2),I<1?tr('مللي أمبير','mA'):tr('أمبير','A')],[tr('القدرة (P = V·I)','Power (P = V·I)'),f(p.V*I,2),tr('وات','W')],[tr('المقاومة R','Resistance R'),f(p.R,0),tr('أوم','Ω')],[tr('R من ميل الرسم','R from graph slope'),est,est==='...'?'':tr('أوم','Ω')]]},
+ draw:function(c,W,H,s,p){grid(c,W,H);var I=p.V/p.R,top=H*.04,ch=H*.46;
+  var x0=W*.1,x1=W*.9,y0=top+22,y1=top+ch;c.strokeStyle='#8aa3a0';c.lineWidth=2.5;c.lineJoin='round';
+  var mid=(x0+x1)/2,rw=W*.2;
+  c.beginPath();c.moveTo(x0,y1);c.lineTo(x0,y0);c.lineTo(mid-rw,y0);c.stroke();
+  coil(c,mid-rw,y0,mid+rw,y0,6,9);
+  c.beginPath();c.moveTo(mid+rw,y0);c.lineTo(x1,y0);c.lineTo(x1,y1);c.lineTo(mid+26,y1);c.moveTo(mid-26,y1);c.lineTo(x0,y1);c.stroke();
+  c.strokeStyle=GOLD;c.lineWidth=2;c.beginPath();c.arc(mid,y1,26,0,7);c.stroke();txt(c,'A',mid,y1+5,GOLD2,15);
+  c.fillStyle='#07090a';c.fillRect(x0-14,(y0+y1)/2-14,28,28);c.strokeStyle='#cfe0dd';c.lineWidth=3;c.beginPath();c.moveTo(x0-14,(y0+y1)/2-6);c.lineTo(x0+14,(y0+y1)/2-6);c.stroke();c.lineWidth=2;c.beginPath();c.moveTo(x0-8,(y0+y1)/2+6);c.lineTo(x0+8,(y0+y1)/2+6);c.stroke();
+  txt(c,'+',x0+24,(y0+y1)/2-4,MINT,14);
+  var vx=mid,vy=y0-20;c.strokeStyle=TEAL;c.lineWidth=1.5;c.beginPath();c.arc(vx,vy+2,0.1,0,1);c.stroke();
+  txt(c,'V = '+f(p.V,1)+tr(' فولت',' V'),mid,y0-18,MINT,12);txt(c,'R = '+f(p.R,0)+' Ω',mid,y0+32,GOLD2,12);
+  txt(c,f(I,3)+' A',mid,y1+44,GOLD2,12);
+  var per=2*((x1-x0)+(y1-y0)),N=26;c.fillStyle=MINT;
+  for(var i=0;i<N;i++){var d=((s.ph+i*per/N)%per);var x,y;var w=x1-x0,h=y1-y0;
+   if(d<w){x=x0+d;y=y0}else if(d<w+h){x=x1;y=y0+(d-w)}else if(d<2*w+h){x=x1-(d-w-h);y=y1}else{x=x0;y=y1-(d-2*w-h)}
+   if(p.V>0){c.globalAlpha=.9;c.beginPath();c.arc(x,y,3,0,7);c.fill()}}c.globalAlpha=1;
+  /* graph */
+  var gx=W*.16,gy=H*.57,gw=W*.74,gh=H*.34,Im=1.2,Vm=12;
+  c.strokeStyle='rgba(255,255,255,.25)';c.lineWidth=1.5;c.beginPath();c.moveTo(gx,gy);c.lineTo(gx,gy+gh);c.lineTo(gx+gw,gy+gh);c.stroke();
+  c.strokeStyle='rgba(255,255,255,.07)';for(var k=1;k<=4;k++){c.beginPath();c.moveTo(gx,gy+gh*k/4);c.lineTo(gx+gw,gy+gh*k/4);c.stroke()}
+  txt(c,tr('V (فولت)','V (volts)'),gx+gw,gy+gh+26,MUT,11,'right');txt(c,tr('I (أمبير)','I (amperes)'),gx-6,gy-6,MUT,11,'left');
+  txt(c,'12',gx+gw,gy+gh+12,MUT,10);txt(c,'1.2',gx-4,gy+8,MUT,10,'right');
+  var ex=Math.min(Im*p.R,Vm);c.strokeStyle='rgba(224,168,0,.55)';c.lineWidth=2;c.beginPath();c.moveTo(gx,gy+gh);c.lineTo(gx+gw*ex/Vm,gy+gh-gh*(ex/p.R)/Im);c.stroke();
+  s.pts.forEach(function(q){c.fillStyle=MINT;c.beginPath();c.arc(gx+gw*q.V/Vm,gy+gh-gh*q.I/Im,4.5,0,7);c.fill()});
+  c.fillStyle='#fff';c.strokeStyle=TEAL;c.lineWidth=3;c.beginPath();c.arc(gx+gw*p.V/Vm,gy+gh-gh*clamp(I,0,Im)/Im,6,0,7);c.fill();c.stroke()},
+ });
+
+/* ---- 3. مقاومة السلك ---- */
+EXPS.push({id:'wire',name:['مقاومة السلك','Resistance of a Wire'],ratio:.8,
+ ctl:[
+  {id:'rho',label:['مادة السلك','Wire material'],type:'select',opts:[[['نيكروم','Nichrome'],1.1e-6],[['حديد','Iron'],1.0e-7],[['ألومنيوم','Aluminium'],2.8e-8],[['نحاس','Copper'],1.7e-8]],val:1.1e-6},
+  {id:'L',label:['طول السلك','Wire length'],min:.5,max:5,step:.1,val:2,unit:['م','m'],d:1},
+  {id:'D',label:['قطر السلك','Wire diameter'],min:.1,max:1,step:.05,val:.4,unit:['مم','mm'],d:2},
+  {id:'V',label:['فرق الجهد','Potential difference'],min:1,max:12,step:.5,val:3,unit:['فولت','V'],d:1}],
+ reset:function(s){s.ph=0},
+ R:function(p){var A=PI*Math.pow(p.D*1e-3,2)/4;return p.rho*p.L/A},
+ step:function(s,p,dt){var I=p.V/this.R(p);s.ph+=dt*clamp(Math.log10(1+I*10)*70,0,200)},
+ reads:function(s,p){var R=this.R(p),I=p.V/R,A=PI*p.D*p.D/4;return [[tr('المقاومة (R)','Resistance (R)'),fa(R),tr('أوم','Ω')],[tr('التيار (I)','Current (I)'),fa(I),tr('أمبير','A')],[tr('مساحة المقطع (A)','Cross-section (A)'),f(A,3),tr('مم²','mm²')],[tr('القدرة المفقودة','Power dissipated'),fa(p.V*I),tr('وات','W')]]},
+ draw:function(c,W,H,s,p){grid(c,W,H);var R=this.R(p),I=p.V/R;var len=W*.8*(p.L/5),th=5+p.D*22,x0=(W-len)/2,cy=H*.42;
+  var cols={'1.1e-6':'#8d8f94','1e-7':'#7b8590','2.8e-8':'#c3cad2','1.7e-8':'#c97b4a'};var col=cols[String(p.rho)]||'#999';
+  c.fillStyle=col;c.beginPath();c.roundRect?c.roundRect(x0,cy-th/2,len,th,th/2):c.rect(x0,cy-th/2,len,th);c.fill();
+  c.fillStyle='rgba(255,255,255,.22)';c.fillRect(x0+th/2,cy-th/2+1.5,len-th,Math.max(1.5,th/5));
+  c.strokeStyle='rgba(126,232,214,.55)';c.lineWidth=1.5;c.beginPath();c.moveTo(x0,cy+th/2+18);c.lineTo(x0+len,cy+th/2+18);c.stroke();
+  txt(c,'L = '+f(p.L,1)+tr(' م',' m'),W/2,cy+th/2+36,MINT,12);
+  c.beginPath();c.moveTo(x0-18,cy-th/2);c.lineTo(x0-18,cy+th/2);c.stroke();txt(c,'d = '+f(p.D,2)+tr(' مم',' mm'),x0-14,cy-th/2-10,MINT,12,'left');
+  var n=Math.max(8,Math.floor(len/14));c.fillStyle=MINT;for(var i=0;i<n;i++){var xx=x0+((i*len/n+s.ph)%len);var yy=cy+Math.sin(i*2.7)*th*.28;c.beginPath();c.arc(xx,yy,Math.min(3,th/4),0,7);c.fill()}
+  txt(c,'R = ρ L / A = '+fa(R)+' Ω',W/2,H*.78,GOLD2,15);
+  if(I>10)txt(c,tr('تحذير: تيار عالي جداً، السلك هيسخن ويتحرق','Warning: very high current, the wire would overheat and burn out'),W/2,H*.9,'#ff9d8a',tr(13,11));
+  else txt(c,'I = '+fa(I)+' A',W/2,H*.9,MINT,13)},
+ });
+
+/* ---- 4. قانون هوك: تحميل تصاعدي وتنزيل تنازلي + تذبذب ---- */
+var HK_K=12.5, HK_SET=[50,100,200,500], HK_L0=.10, hkG=null;
+function hkL(s){return (HK_L0+s.x)*100}
+function hkExp(s){return s.phase==='load'?HK_SET[s.idx]:(s.phase==='unload'?HK_SET[3-s.idx]:0)}
+function hkMean(s,m){var r=s.rows[m];if(!r)return null;var a=r.up==null?null:r.up-HK_L0*100,d=r.down==null?null:r.down-HK_L0*100;if(a==null&&d==null)return null;if(a==null)return d;if(d==null)return a;return (a+d)/2}
+function hkK(s){var xs=[],ys=[],i;
+ for(i=0;i<HK_SET.length;i++){var d=hkMean(s,HK_SET[i]);if(d!=null){xs.push(d/100);ys.push(HK_SET[i]/1000*9.81)}}
+ if(xs.length<2)return null;var n=xs.length,sx=0,sy=0,sxx=0,sxy=0;
+ for(i=0;i<n;i++){sx+=xs[i];sy+=ys[i];sxx+=xs[i]*xs[i];sxy+=xs[i]*ys[i]}
+ var den=n*sxx-sx*sx;if(Math.abs(den)<1e-9)return null;return (n*sxy-sx*sy)/den}
+function hkGrav(s){var xs=[],ys=[],i;
+ for(i=0;i<HK_SET.length;i++){var d=hkMean(s,HK_SET[i]),T=s.tim[HK_SET[i]];if(d!=null&&T){xs.push(d/100);ys.push(T*T)}}
+ if(xs.length<2)return null;var n=xs.length,sx=0,sy=0,sxx=0,sxy=0;
+ for(i=0;i<n;i++){sx+=xs[i];sy+=ys[i];sxx+=xs[i]*xs[i];sxy+=xs[i]*ys[i]}
+ var den=n*sxx-sx*sx;if(Math.abs(den)<1e-9)return null;var sl=(n*sxy-sx*sy)/den;if(sl<=0)return null;return 4*Math.PI*Math.PI/sl}
+function hkGeo(W,H,s){
+ var sc=H*.92, top=30, cx=W*.26, rx=W*.58, yb=top+(HK_L0+s.x)*sc;
+ var tw=56,gap=6,n=4,tot=n*tw+(n-1)*gap,x0=(W-tot)/2,ty=H-20,tt=[];
+ for(var j=0;j<n;j++)tt.push({x:x0+tw/2+j*(tw+gap),y:ty,w:HK_SET[j]});
+ return {sc:sc,top:top,cx:cx,rx:rx,yb:yb,tray:tt,tw:tw};
+}
+function hkDisc(c,x,y,w,h,m,act){
+ var g=c.createLinearGradient(x-w/2,0,x+w/2,0);g.addColorStop(0,GOLD);g.addColorStop(1,'#a07a00');
+ c.fillStyle=g;c.beginPath();c.roundRect?c.roundRect(x-w/2,y-h/2,w,h,Math.min(6,h/2)):c.rect(x-w/2,y-h/2,w,h);c.fill();
+ if(act){c.strokeStyle=MINT;c.lineWidth=2;c.stroke()}
+ txt(c,f(m,0)+tr(' جم',' g'),x,y+(h>18?4:3.5),'#201700',h>18?11:10);
+}
+EXPS.push({id:'hooke',name:["قانون هوك","Hooke's Law"],ratio:1.25,
+ ctl:[],
+ btns:[[['سجّل الطول','Record length'],'rec'],[['ابدأ التوقيت','Start timing'],'tim'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(!s.rows){s.rows={};s.phase='load';s.idx=0;s.loaded=0;s.x=0;s.v=0;s.tim={};s.t20=0;s.hint='';s.timer=null}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.rows={};s.phase='load';s.idx=0;s.loaded=0;s.x=0;s.v=0;s.tim={};s.t20=0;s.hint='';s.timer=null;s.drag=null;return}
+  if(a==='rec'){
+   if(!s.loaded){s.hint=tr('علّق وزن الأول.','Hang a weight first.');return}
+   var exp=hkExp(s);
+   if(!exp){s.hint=tr('القراءات كلها اتسجلت.','All readings are recorded.');return}
+   if(s.loaded!==exp){s.hint=tr('المطلوب دلوقتي ','Now hang ')+exp+tr(' جم.',' g.');return}
+   s.rows[s.loaded]=s.rows[s.loaded]||{};
+   if(s.phase==='load')s.rows[s.loaded].up=hkL(s);else s.rows[s.loaded].down=hkL(s);
+   s.hint='';s.idx++;
+   if(s.idx>=4){if(s.phase==='load'){s.phase='unload';s.idx=0}else{s.phase='done';s.idx=0}}
+   return}
+  if(a==='tim'){
+   if(!s.loaded){s.hint=tr('علّق وزن الأول.','Hang a weight first.');return}
+   s.timer={c:0,t0:null,clock:0,t20:0,on:true};s.t20=0;
+   s.hint=tr('اسحب الكتلة لتحت وسيبها، العدّاد بيعد 20 ذبذبة.','Pull the mass down and let go, the counter counts 20 swings.');
+   return}
+ },
+ step:function(s,p,dt){
+  var m=s.loaded/1000,xe=m*9.81/HK_K,n=12,h=dt/n,i;
+  for(i=0;i<n;i++){var a=(m*9.81-HK_K*s.x-0.04*s.v)/(m||.02);s.v+=a*h;s.x+=s.v*h}
+  if(s.x<0){s.x=0;s.v=0}
+  if(s.timer&&s.timer.on){s.timer.clock+=dt;
+   var d=s.x-xe,prev=s.timer.prev==null?d:s.timer.prev;
+   if(prev<=0&&d>0){s.timer.c++;if(s.timer.c===1)s.timer.t0=s.timer.clock;
+    if(s.timer.c===21){s.timer.t20=s.timer.clock-s.timer.t0;s.timer.on=false;s.t20=s.timer.t20;if(s.loaded)s.tim[s.loaded]=s.timer.t20/20}}
+   s.timer.prev=d}
+ },
+ reads:function(s,p){var m=s.loaded,Wt=m/1000*9.81,dl=(hkL(s)-HK_L0*100),k=hkK(s),gv=hkGrav(s);
+  var T=(s.t20?s.t20/20:null);
+  return [[tr('الكتلة المعلّقة','Hanging mass'),f(m,0),tr('جم','g')],
+   [tr('الطول L','Length L'),f(hkL(s),1),tr('سم','cm')],
+   [tr('الاستطالة ΔL','Extension ΔL'),f(dl,1),tr('سم','cm')],
+   [tr('k من ميل الرسم','k from the slope'),k==null?'...':f(k,1),tr('نيوتن/م','N/m')],
+   [tr('زمن الذبذبة T','Period T'),T==null?'...':f(T,3),tr('ث','s')],
+   [tr('g من التذبذب','g from the swings'),gv==null?'...':f(gv,2),tr('م/ث²','m/s²')]]},
+ touch:{
+  down:function(s,p,x,y){var g=hkG;if(!g)return;
+   if(s.loaded&&Math.abs(x-g.cx)<34&&Math.abs(y-g.yb)<26){s.drag={k:'hang',w:s.loaded,x:x,y:y,sx:x,sy:y};return}
+   for(var j=0;j<g.tray.length;j++){var t=g.tray[j];if(Math.abs(x-t.x)<g.tw/2+4&&Math.abs(y-t.y)<16){s.drag={k:'tray',w:t.w,x:x,y:y,sx:x,sy:y};return}}},
+  move:function(s,p,x,y){var g=hkG;if(!s.drag||!g)return;
+   if(s.drag.k==='hang'){var xe=(s.loaded/1000*9.81)/HK_K;s.x=Math.max(0,xe+(y-g.yb)/g.sc);s.v=0;if(s.timer){s.timer.c=0;s.timer.t0=null;s.timer.clock=0;s.timer.prev=null;s.timer.on=true}s.t20=0}
+   s.drag.x=x;s.drag.y=y},
+  up:function(s,p,x,y){var g=hkG,d=s.drag;if(!d||!g)return;s.drag=null;
+   if(d.k==='hang'){
+    if(y>g.tray.y-40){if(s.loaded&&s.phase==='unload'){s.loaded=0;s.x=0;s.v=0}}
+    else{s.v=0}
+    return}
+   var moved=Math.hypot(x-d.sx,y-d.sy),near=Math.hypot(x-g.cx,y-g.yb)<90;
+   if(moved<14||near){
+    var exp=hkExp(s);
+    if(exp&&d.w!==exp){s.hint=tr('الترتيب: ','Order: ')+tr('حمّل ','load ')+HK_SET.join(' ← ')+tr(' وبعدين نزّل ',' then unload ')+HK_SET.slice().reverse().join(' ← ');return}
+    s.loaded=d.w;s.x=d.w/1000*9.81/HK_K;s.v=0;s.timer=null;s.hint=''}},
+  cancel:function(s,p){s.drag=null}
+ },
+ draw:function(c,W,H,s,p){hkG=hkGeo(W,H,s);var g=hkG,top=g.top,cx=g.cx,rx=g.rx,yb=g.yb,i;
+  grid(c,W,H);
+  c.fillStyle='#2a3a3a';c.fillRect(cx-58,top-14,116,10);
+  c.strokeStyle='#cfe0dd';c.lineWidth=2;coil(c,cx,top-4,cx,yb-4,9,12);
+  c.strokeStyle=MINT;c.lineWidth=2.5;c.beginPath();c.arc(cx,yb+4,5,0,7);c.stroke();
+  if(s.loaded)hkDisc(c,cx,yb+18,48,15,s.loaded);
+  c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=1.5;c.beginPath();c.moveTo(rx,top);c.lineTo(rx,top+50*(g.sc/100));c.stroke();
+  for(var cm=0;cm<=50;cm+=5){var yy=top+(cm/100)*g.sc;c.beginPath();c.moveTo(rx,yy);c.lineTo(rx-(cm%10===0?11:5),yy);c.stroke();if(cm%20===0)txt(c,f(cm,0),rx+5,yy+4,MUT,9,'left')}
+  txt(c,tr('سم','cm'),rx+5,top-6,MUT,9,'left');
+  c.fillStyle=GOLD2;c.beginPath();c.moveTo(rx,yb);c.lineTo(rx+7,yb-5);c.lineTo(rx+7,yb+5);c.closePath();c.fill();
+  txt(c,f(hkL(s),1),cx+34,yb+4,GOLD2,11,'left');
+  // table
+  var tx=W*.04,tw2=W*.92,ty2=H-152,rh=15,cols=[tx+tw2*.13,tx+tw2*.40,tx+tw2*.65,tx+tw2*.87];
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty2,tw2,rh*5);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty2,tw2,rh*5);
+  var hd=['m (g)','L up','L down','ΔL̄ (cm)'];
+  for(i=0;i<4;i++)txt(c,hd[i],cols[i],ty2+rh*.72,MUT,9,'center');
+  for(i=0;i<4;i++){var m=HK_SET[i],r=s.rows[m]||{},yy2=ty2+rh*(i+1.72);
+   txt(c,f(m,0),cols[0],yy2,INK,9.5,'center');
+   txt(c,r.up==null?'-':f(r.up,1),cols[1],yy2,r.up==null?MUT:INK,9.5,'center');
+   txt(c,r.down==null?'-':f(r.down,1),cols[2],yy2,r.down==null?MUT:INK,9.5,'center');
+   var mn=hkMean(s,m);txt(c,mn==null?'-':f(mn,1),cols[3],yy2,mn==null?MUT:MINT,9.5,'center')}
+  // order line
+  var ord=s.phase==='load'?tr('حمّل: ','Load: ')+HK_SET.join(' ← '):(s.phase==='unload'?tr('نزّل: ','Unload: ')+HK_SET.slice().reverse().join(' ← '):tr('خلصت القراءات','Readings complete'));
+  txt(c,ord,W/2,ty2-14,s.phase==='done'?MINT:GOLD2,tr(10.5,10));
+  if(s.hint)txt(c,s.hint,W/2,H-46,'#ff9d8a',tr(9.5,9));
+  c.strokeStyle='rgba(255,255,255,.07)';c.lineWidth=1;c.beginPath();c.moveTo(10,H-34);c.lineTo(W-10,H-34);c.stroke();
+  for(i=0;i<g.tray.length;i++)hkDisc(c,g.tray[i].x,g.tray[i].y,g.tw,20,g.tray[i].w);
+  if(s.drag)hkDisc(c,s.drag.x,s.drag.y,56,20,s.drag.w,true);
+ },
+ });
+
+/* ---- 5. أرخميدس: خمس أجزاء من المانيوال، علّق ونزّل بالميزان ---- */
+var ARB={
+ solid:{rho:7.8,V:20,w:30,h:24,ar:'جسم صلب',en:'solid body',col:'#7b8590'},
+ wood:{rho:.6,V:30,w:30,h:20,ar:'جسم طافي',en:'floating solid',col:'#b98a52'},
+ sinker:{rho:8.4,V:5,w:20,h:16,ar:'ثقل',en:'sinker',col:'#c3cad2'},
+ wire:{rho:7.8,V:.942,w:14,h:34,ar:'سلك',en:'wire',col:'#c97b4a'}
+};
+var AR_LIQ={water:{d:1,ar:'ماء',en:'water'},unk:{d:1.26,ar:'سائل مجهول',en:'unknown liquid'}};
+var AR_PARTS=[
+ {ar:'أ: تحقيق قاعدة أرخميدس',en:'A: Verifying the principle',items:['solid'],liq:'water',
+  rows:[['W1','وزن الجسم في الهوا','Weight in air'],['W2','الوزن الظاهري في السائل','Apparent weight in liquid'],['F','قوة الدفع F = W1 − W2','Buoyant force F = W1 − W2'],['Vd','حجم الجسم × كثافة السائل','Volume × liquid density']]},
+ {ar:'ب: كثافة الجسم الصلب',en:'B: Specific gravity of a solid',items:['solid'],liq:'water',
+  rows:[['W1','الوزن في الهوا','Weight in air'],['W2','الوزن الظاهري في الماء','Apparent weight in water'],['SG','الكثافة النسبية SG = W1/(W1 − W2)','Relative density SG = W1/(W1 − W2)']]},
+ {ar:'ج: جسم طافي بالثقل',en:'C: Floating solid with a sinker',items:['sinker','wood'],liq:'water',
+  rows:[['Ws','وزن الطافي في الهوا','Weight of the floating solid in air'],['R1','الطافي في الهوا والثقل مغمور','Solid in air, sinker immersed'],['R2','الاتنين مغمورين','Both immersed'],['SG','الكثافة النسبية SG = Ws/(R1 − R2)','Relative density SG = Ws/(R1 − R2)']]},
+ {ar:'د: كثافة سائل مجهول',en:'D: Specific gravity of an unknown liquid',items:['solid'],liq:'water',
+  rows:[['W1','الوزن في الهوا','Weight in air'],['W2','الوزن الظاهري في السائل المجهول','Apparent weight in the unknown liquid'],['W3','الوزن الظاهري في الماء','Apparent weight in water'],['SG','الكثافة النسبية للسائل = (W1 − W2)/(W1 − W3)','Liquid SG = (W1 − W2)/(W1 − W3)']]},
+ {ar:'هـ: طول سلك مجهول',en:'E: Length of an unknown wire',items:['wire'],liq:'water',
+  rows:[['W1','وزن السلك في الهوا','Weight in air'],['W2','الوزن الظاهري في الماء','Apparent weight in water'],['L','الطول L = (W1 − W2)/(π r² d)','Length L = (W1 − W2)/(π r² d)']]}
+];
+var arG=null;
+function arGeo(W,H,s){
+ var cx=W*.5,top=8,sh=48,bx=W*.05,bw=W*.52,btop=H*.26,bot=H*.76;
+ var lv=btop+(bot-btop)*.50;
+ var tw=56,gap=8,items=AR_PARTS[s.part].items,n=items.length,tot=n*tw+(n-1)*gap,x0=(W-tot)/2,ty=H-18,tt=[];
+ for(var j=0;j<n;j++)tt.push({x:x0+tw/2+j*(tw+gap),y:ty,w:tw,id:items[j]});
+ return {cx:cx,top:top,sh:sh,bx:bx,bw:bw,btop:btop,bot:bot,lv:lv,tray:tt,tw:tw};
+}
+function arSub(s,g,id,top,h){
+ var b=ARB[id],f=Math.max(0,Math.min(1,(top+h-g.lv)/h));
+ return {f:f,Vs:b.V*f,mass:b.rho*b.V};
+}
+function arAssemble(s,g){
+ var out=[],y=s.by,ids=s.hang.slice();
+ if(s.part===2)ids.sort(function(a,b){return a==='sinker'?-1:(b==='sinker'?1:0)});
+ for(var i=0;i<ids.length;i++){var b=ARB[ids[i]];var top=y-b.h;out.push({id:ids[i],top:top,h:b.h,y:top+b.h/2});y=top-30}
+ return out;
+}
+function arWeight(s,g){
+ var asm=arAssemble(s,g),d=AR_LIQ[s.liq].d,tot=0,parts=[];
+ for(var i=0;i<asm.length;i++){var a=asm[i],q=arSub(s,g,a.id,a.top,a.h);tot+=q.mass-q.Vs*d;parts.push(q)}
+ return {w:tot,parts:parts,asm:asm}
+}
+EXPS.push({id:'archimedes',name:['أرخميدس والكثافة',"Archimedes' Principle and Density"],ratio:1.25,
+ ctl:[{id:'part',label:['الجزء','Part'],type:'select',opts:AR_PARTS.map(function(q,i){return [q.ar,i]}),val:0},
+  {id:'liq',label:['السائل في الكوب','Liquid in the beaker'],type:'select',opts:[[['ماء','water'],0],[['سائل مجهول','unknown liquid'],1]],val:0}],
+ btns:[[['سجّل قراءة','Record reading'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.part===undefined){s.part=0;s.hang=[];s.by=110;s.drag=null;s.rec={};s.liq='water';s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.hang=[];s.by=110;s.drag=null;s.rec={};s.liq=AR_PARTS[s.part].liq;s.hint='';return}
+  if(a==='rec'){
+   var g=arG;if(!g||!s.hang.length){s.hint=tr('علّق جسم الأول.','Hang a body first.');return}
+   var W=arWeight(s,g),P=AR_PARTS[s.part],k=s.rec;
+   var dry=true;for(var q2=0;q2<W.parts.length;q2++)if(W.parts[q2].f>0.001)dry=false;
+   if(s.part===0||s.part===1){var air=0;for(var i=0;i<s.hang.length;i++)air+=ARB[s.hang[i]].rho*ARB[s.hang[i]].V;
+    if(k.W1==null){if(!dry){s.hint=tr('ارفع الجسم فوق السائل الأول.','Lift the body clear of the liquid first.');return}
+     k.W1=air;k.Vd=ARB[s.hang[0]].V*AR_LIQ[s.liq].d;s.hint=tr('سجّلت الوزن في الهوا. نزّل الجسم في السائل وسجّل تاني.','Recorded in air. Lower it into the liquid and record again.');return}
+    k.W2=W.w;k.F=k.W1-W.w;if(s.part===1)k.SG=k.W1/(k.W1-k.W2);s.hint=''}
+   else if(s.part===2){
+    if(s.hang.length===1&&s.hang[0]==='wood'&&k.Ws==null&&dry){k.Ws=ARB.wood.rho*ARB.wood.V;s.hint=tr('سجّلت وزن الطافي. علّق الثقل كمان تحته.','Recorded the floating solid. Now hang the sinker below it.');return}
+    if(s.hang.length===2&&W.parts[0].f>0.95&&W.parts[1].f<0.15){k.R1=W.w;s.hint=tr('R1 اتسجل. نزّل الاتنين في الماء.','R1 recorded. Now lower both into the water.');return}
+    if(s.hang.length===2&&W.parts[0].f>0.95&&W.parts[1].f>0.95){k.R2=W.w;k.SG=k.Ws/(k.R1-k.R2);s.hint='';return}
+    if(s.hang.length===0){s.hint=tr('علّق الطافي الأول وسجّل وزنه.','Hang the floating solid first and record its weight.');return}
+    s.hint=tr('نزّل الثقل بس في الماء، والطافي لسه في الهوا.','Lower just the sinker into the water, the floating solid still in air.');return}
+   else if(s.part===3){
+    if(k.W1==null){if(!dry){s.hint=tr('ارفع الجسم فوق السائل الأول.','Lift the body clear of the liquid first.');return}
+     k.W1=W.w;s.hint=tr('سجّلت الوزن في الهوا. نزّله في الماء وسجّل.','Recorded in air. Lower it into the water and record.');return}
+    if(s.liq==='water'){if(!dry){k.W3=W.w;s.hint=tr('W3 اتسجل. غيّر السائل للسائل المجهول وسجّل.','W3 recorded. Switch to the unknown liquid and record.');return}
+      s.hint=tr('نزّل الجسم في الماء الأول.','Lower the body into the water first.');return}
+    k.W2=W.w;k.SG=(k.W1-k.W2)/(k.W1-k.W3);s.hint=''}
+   else{
+    if(k.W1==null){if(!dry){s.hint=tr('ارفع السلك فوق الماء الأول.','Lift the wire clear of the water first.');return}
+     k.W1=W.w;s.hint=tr('سجّلت الوزن في الهوا. نزّل السلك في الماء وسجّل.','Recorded in air. Lower the wire into the water and record.');return}
+    k.W2=W.w;k.L=(k.W1-k.W2)/(Math.PI*0.05*0.05*AR_LIQ[s.liq].d);s.hint=''}
+   return}
+ },
+ step:function(s,p,dt){
+  if(p.part!=null&&s.part!==p.part){s.part=p.part;s.hang=[];s.rec={};s.by=110;s.hint='';s.liq=AR_PARTS[s.part].liq}
+  var want=(s.part===3&&p.liq===1)?'unk':AR_PARTS[s.part].liq;
+  if(s.liq!==want){s.liq=want;s.hint=''}},
+ reads:function(s,p){
+  var g=arG,W=g?arWeight(s,g):{w:0},P=AR_PARTS[s.part],k=s.rec||{},out=[];
+  out.push([tr('الجزء','Part'),tr(P.ar.split(':')[0],P.en.split(':')[0]),'']);
+  if(s.part===0||s.part===1){
+   out.push([tr('الوزن في الهوا W1','Weight in air W1'),k.W1==null?'...':f(k.W1,2),tr('جم','g')]);
+   out.push([tr('قراءة الميزان دلوقتي','Balance now'),f(W.w,2),tr('جم','g')]);
+   if(s.part===0){out.push([tr('قوة الدفع F','Buoyant force F'),k.F==null?'...':f(k.F,2),tr('جم','g')]);
+    out.push([tr('حجم × كثافة V·d','Volume × density V·d'),k.Vd==null?'...':f(k.Vd,2),tr('جم','g')])}
+   else out.push([tr('الكثافة النسبية SG','Relative density SG'),k.SG==null?'...':f(k.SG,2),'']) }
+  else if(s.part===2){
+   out.push([tr('Ws وزن الطافي','Ws, floating solid'),k.Ws==null?'...':f(k.Ws,2),tr('جم','g')]);
+   out.push([tr('R1','R1'),k.R1==null?'...':f(k.R1,2),tr('جم','g')]);
+   out.push([tr('R2','R2'),k.R2==null?'...':f(k.R2,2),tr('جم','g')]);
+   out.push([tr('الكثافة النسبية SG','Relative density SG'),k.SG==null?'...':f(k.SG,2),''])}
+  else if(s.part===3){
+   out.push([tr('W1 في الهوا','W1 in air'),k.W1==null?'...':f(k.W1,2),tr('جم','g')]);
+   out.push([tr('W2 في السائل المجهول','W2 in unknown liquid'),k.W2==null?'...':f(k.W2,2),tr('جم','g')]);
+   out.push([tr('W3 في الماء','W3 in water'),k.W3==null?'...':f(k.W3,2),tr('جم','g')]);
+   out.push([tr('كثافة السائل النسبية','Liquid relative density'),k.SG==null?'...':f(k.SG,2),''])}
+  else{
+   out.push([tr('W1 في الهوا','W1 in air'),k.W1==null?'...':f(k.W1,2),tr('جم','g')]);
+   out.push([tr('W2 في الماء','W2 in water'),k.W2==null?'...':f(k.W2,2),tr('جم','g')]);
+   out.push([tr('الطول L','Length L'),k.L==null?'...':f(k.L,1),tr('سم','cm')])}
+  return out},
+ touch:{
+  down:function(s,p,x,y){var g=arG;if(!g)return;
+   var asm=arAssemble(s,g);
+   for(var i=0;i<asm.length;i++){var a=asm[i];if(Math.abs(x-g.cx)<26&&Math.abs(y-a.y)<a.h/2+8){s.drag={k:'asm',dy:y-s.by};return}}
+   for(var j=0;j<g.tray.length;j++){var t=g.tray[j];if(Math.abs(x-t.x)<g.tw/2&&Math.abs(y-t.y)<22){s.drag={k:'tray',id:t.id,x:x,y:y,sx:x,sy:y};return}}},
+  move:function(s,p,x,y){var g=arG;if(!s.drag||!g)return;
+   if(s.drag.k==='asm')s.by=Math.max(70,Math.min(g.bot-6,y-s.drag.dy));
+   else{s.drag.x=x;s.drag.y=y}},
+  up:function(s,p,x,y){var g=arG,d=s.drag;if(!d||!g)return;s.drag=null;
+   if(d.k==='tray'){
+    if(Math.hypot(x-d.sx,y-d.sy)>=14){
+     if(s.hang.length>=2)s.hang.shift();
+     s.hang.push(d.id);s.by=110}
+    return}
+   if(d.k==='asm'&&y>g.tray.y-40){s.hang=[];s.by=110}},
+  cancel:function(s,p){s.drag=null}
+ },
+ draw:function(c,W,H,s,p){arG=arGeo(W,H,s);var g=arG,i;
+  grid(c,W,H);
+  // beaker
+  c.fillStyle='rgba(255,255,255,.03)';c.fillRect(g.bx,g.btop,g.bw,g.bot-g.btop);
+  c.fillStyle=AR_LIQ[s.liq].d>1.2?'rgba(180,230,190,.30)':'rgba(63,179,164,.34)';
+  c.fillRect(g.bx+3,g.lv,g.bw-6,g.bot-g.lv-2);
+  c.strokeStyle='rgba(255,255,255,.42)';c.lineWidth=2.5;c.beginPath();c.moveTo(g.bx,g.btop);c.lineTo(g.bx,g.bot);c.lineTo(g.bx+g.bw,g.bot);c.lineTo(g.bx+g.bw,g.btop);c.stroke();
+  c.strokeStyle='rgba(126,232,214,.75)';c.lineWidth=1.5;c.beginPath();c.moveTo(g.bx+2,g.lv);c.lineTo(g.bx+g.bw-2,g.lv);c.stroke();
+  txt(c,tr(AR_LIQ[s.liq].ar,AR_LIQ[s.liq].en),g.bx+g.bw/2,g.btop-8,MUT,10);
+  // balance
+  c.fillStyle='#16211f';c.strokeStyle='rgba(126,232,214,.45)';c.lineWidth=1.5;
+  c.beginPath();c.roundRect?c.roundRect(g.cx-30,g.top,60,g.sh,10):c.rect(g.cx-30,g.top,60,g.sh);c.fill();c.stroke();
+  c.fillStyle='#2a3a3a';c.fillRect(g.cx-26,g.top-6,52,7);
+  var W2=arWeight(s,g);
+  txt(c,f(W2.w,2)+tr(' جم',' g'),g.cx,g.top+g.sh-14,MINT,15);
+  c.strokeStyle='#cfe0dd';c.lineWidth=1.6;c.beginPath();c.moveTo(g.cx,g.top+g.sh);c.lineTo(g.cx,s.by);c.stroke();
+  // assembly
+  var asm=W2.asm;
+  for(i=0;i<asm.length;i++){var a=asm[i],b=ARB[a.id];
+   c.fillStyle=b.col;c.fillRect(g.cx-b.w/2,a.top,b.w,b.h);
+   c.strokeStyle='rgba(0,0,0,.35)';c.lineWidth=1;c.strokeRect(g.cx-b.w/2,a.top,b.w,b.h);
+   if(b.h>=16)txt(c,tr(b.ar,b.en),g.cx,a.y+3.5,'#0b1512',8.5)}
+  // table
+  var tx=W*.04,tw2=W*.92,ty2=H-140,rh=13,P=AR_PARTS[s.part],k=s.rec||{};
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty2,tw2,rh*(P.rows.length+1));
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty2,tw2,rh*(P.rows.length+1));
+  txt(c,tr('القراءة','Reading'),tx+tw2*.30,ty2+rh*.72,MUT,9,'center');
+  txt(c,tr('القيمة','Value'),tx+tw2*.78,ty2+rh*.72,MUT,9,'center');
+  for(i=0;i<P.rows.length;i++){var r=P.rows[i],vv=k[r[0]],yy=ty2+rh*(i+1.72);
+   txt(c,tr(r[1],r[2]),tx+tw2*.30,yy,INK,8.6,'center');
+   txt(c,vv==null?'-':f(vv,2),tx+tw2*.78,yy,vv==null?MUT:MINT,9.5,'center')}
+  if(s.hint)txt(c,s.hint,W/2,H-52,'#ff9d8a',tr(9.2,8.8));
+  // tray
+  for(i=0;i<g.tray.length;i++){var t=g.tray[i],b2=ARB[t.id];
+   c.fillStyle='rgba(255,255,255,.05)';c.fillRect(t.x-g.tw/2,t.y-16,g.tw,32);
+   c.fillStyle=b2.col;c.fillRect(t.x-14,t.y-12,28,20);
+   txt(c,tr(b2.ar,b2.en),t.x,t.y+14,MUT,8)}
+  if(s.drag&&s.drag.k==='tray'){var b3=ARB[s.drag.id];c.fillStyle=b3.col;c.fillRect(s.drag.x-14,s.drag.y-12,28,20);c.strokeStyle=MINT;c.lineWidth=2;c.strokeRect(s.drag.x-14,s.drag.y-12,28,20)}
+ },
+ });
+
+/* ---- 6. العدسات والمرايا ---- */
+var OPT=[[['عدسة محدبة (مجمّعة)','Convex lens (converging)'],0],[['عدسة مقعرة (مفرّقة)','Concave lens (diverging)'],1],[['مرآة مقعرة (مجمّعة)','Concave mirror (converging)'],2],[['مرآة محدبة (مفرّقة)','Convex mirror (diverging)'],3]];
+EXPS.push({id:'optics',name:['العدسات والمرايا','Lenses and Mirrors'],ratio:.82,
+ ctl:[
+  {id:'type',label:['نوع الأداة','Optical device'],type:'select',opts:OPT,val:0},
+  {id:'f',label:['البعد البؤري','Focal length'],min:5,max:25,step:1,val:10,unit:['سم','cm'],d:0},
+  {id:'dO',label:['بعد الجسم','Object distance'],min:4,max:40,step:1,val:25,unit:['سم','cm'],d:0}],
+ reset:function(){},
+ step:function(){},
+ calc:function(p){var mir=p.type>=2,fs=(p.type===0||p.type===2)?p.f:-p.f;var den=p.dO-fs;if(Math.abs(den)<.25)return {fs:fs,mir:mir,none:true};var di=fs*p.dO/den;return {fs:fs,mir:mir,di:di,m:-di/p.dO}},
+ reads:function(s,p){var r=this.calc(p);if(r.none)return [[tr('موضع الصورة','Image position'),tr('لا تتكون','No image'),'' ],[tr('التكبير','Magnification'),'-',''],[tr('النوع','Image type'),'-',''],[tr('الاتجاه','Orientation'),'-','']];
+  var real=r.di>0;return [[tr('بعد الصورة (v)','Image distance (v)'),f(Math.abs(r.di),1),tr('سم','cm')],[tr('التكبير (m)','Magnification (m)'),f(Math.abs(r.m),2),'×'],[tr('النوع','Image type'),real?tr('حقيقية','Real'):tr('تقديرية','Virtual'),'' ],[tr('الاتجاه','Orientation'),(r.m<0?tr('مقلوبة','Inverted'):tr('معتدلة','Upright'))+' / '+(Math.abs(r.m)>1.02?tr('مكبّرة','Magnified'):Math.abs(r.m)<.98?tr('مصغّرة','Diminished'):tr('نفس الحجم','Same size')),'']]},
+ draw:function(c,W,H,s,p){grid(c,W,H);var r=this.calc(p),ay=H*.5,cx=W*.5,sx=W*.46/40,sy=sx*1.9,h=4;
+  c.strokeStyle='rgba(255,255,255,.25)';c.lineWidth=1;c.beginPath();c.moveTo(0,ay);c.lineTo(W,ay);c.stroke();
+  var dir=r.mir?-1:1,fsx=cx+dir*r.fs*sx*(r.mir?-1:1);
+  /* البؤرة */
+  var fpos=r.mir?[cx-r.fs*sx]:[cx+Math.abs(r.fs)*sx,cx-Math.abs(r.fs)*sx];
+  if(r.mir){fpos=[cx-r.fs*sx,cx-2*r.fs*sx]}
+  fpos.forEach(function(x,i){c.fillStyle=GOLD2;c.beginPath();c.arc(x,ay,3,0,7);c.fill();txt(c,r.mir?(i?'C':'F'):'F',x,ay+16,GOLD2,11)});
+  /* الأداة */
+  c.lineWidth=3;c.strokeStyle=MINT;var hh=h*sy*1.9;
+  if(!r.mir){c.beginPath();c.moveTo(cx,ay-hh);c.lineTo(cx,ay+hh);c.stroke();var s_=p.type===0?1:-1;
+   [[ay-hh,1],[ay+hh,-1]].forEach(function(q){c.beginPath();c.moveTo(cx,q[0]);c.lineTo(cx-9*s_,q[0]+q[1]*(s_>0?10:-10)*-1*-1);c.moveTo(cx,q[0]);c.lineTo(cx+9*s_,q[0]+q[1]*(s_>0?10:-10)*-1*-1);c.stroke()})}
+  else{c.beginPath();var bend=p.type===2?-14:14;c.moveTo(cx,ay-hh);c.quadraticCurveTo(cx+bend*2*-1*-1*(p.type===2?1:-1)*-1,ay,cx,ay+hh);c.stroke();c.lineWidth=1;c.strokeStyle='rgba(255,255,255,.3)';for(var i=-5;i<=5;i++){var yy=ay+i*hh/5.4;c.beginPath();c.moveTo(cx+(p.type===2?0:0),yy);c.lineTo(cx+10,yy+8);c.stroke()}}
+  /* الجسم */
+  var ox=cx-p.dO*sx,oy=ay-h*sy;arrow(c,ox,ay,ox,oy,GOLD,3.5);txt(c,tr('الجسم','Object'),ox,ay+16,GOLD2,11);
+  if(r.none){txt(c,tr('الجسم عند البؤرة: الأشعة بتخرج متوازية ومفيش صورة','Object at the focal point: the rays leave parallel, so no image forms'),W/2,H*.93,'#ff9d8a',tr(12,11));return}
+  var ix=r.mir?cx-r.di*sx:cx+r.di*sx,iy=ay-r.m*h*sy,real=r.di>0,pd=r.mir?-1:1;
+  function ray(Px,Py,col){c.strokeStyle=col;c.lineWidth=1.8;c.beginPath();c.moveTo(ox,oy);c.lineTo(Px,Py);c.stroke();
+   var vx=ix-Px,vy=iy-Py,L=Math.hypot(vx,vy)||1,realDir=(vx*pd>0);var ux=vx/L*(realDir?1:-1),uy=vy/L*(realDir?1:-1);
+   c.beginPath();c.moveTo(Px,Py);c.lineTo(Px+ux*3000,Py+uy*3000);c.stroke();
+   if(!realDir){c.setLineDash([5,5]);c.globalAlpha=.7;c.beginPath();c.moveTo(Px,Py);c.lineTo(ix,iy);c.stroke();c.setLineDash([]);c.globalAlpha=1}}
+  ray(cx,oy,'#7ee8d6');ray(cx,ay,'#f6d98b');
+  c.globalAlpha=real?1:.75;if(!real)c.setLineDash([4,4]);arrow(c,ix,ay,ix,iy,'#ff8a7a',3.5);c.setLineDash([]);c.globalAlpha=1;
+  txt(c,real?tr('الصورة (حقيقية)','Image (real)'):tr('الصورة (تقديرية)','Image (virtual)'),clamp(ix,50,W-50),ay+(iy<ay?30:-Math.abs(iy-ay)-8)+(iy<ay?0:0),'#ff8a7a',11)},
+ });
+
+/* ---- 7. المستوى المائل: ارفع، حط، سيب ---- */
+var IN_MU=.30, inG=null;
+function inGeo(W,H,s){
+ var th=s.th*PI/180,px=W*.10,py=H*.66,Lr=W*.62;
+ return {th:th,px:px,py:py,Lr:Lr,ex:px+Lr*Math.cos(th),ey:py-Lr*Math.sin(th),ppm:Lr/1.5,trayY:H-26,bs:36};
+}
+function inBlk(g,s){
+ return {x:g.px+s.d*Math.cos(g.th)+Math.sin(g.th)*13,y:g.py-s.d*Math.sin(g.th)+Math.cos(g.th)*13};
+}
+EXPS.push({id:'incline',name:['المستوى المائل','Inclined Plane'],ratio:1.02,
+ ctl:[],
+ btns:[[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.th===undefined){s.th=18;s.d=0;s.v=0;s.moving=false;s.placed=false;s.muFound=null;s.drag=null}s.drag=null},
+ act:function(s,p,a){if(a==='reset'){s.v=0;s.moving=false;s.placed=false;s.drag=null}},
+ step:function(s,p,dt){var g=inG;if(!g||s.drag||!s.placed)return;
+  var th=s.th*PI/180,t=Math.tan(th);
+  if(!s.moving&&t>IN_MU+1e-9){s.moving=true;if(s.muFound==null||t<s.muFound)s.muFound=t}
+  if(s.moving){var a=9.81*(Math.sin(th)-IN_MU*Math.cos(th));s.v+=a*dt;
+   if(s.v<=0){s.v=0;s.moving=false;return}
+   s.d-=s.v*dt*g.ppm;
+   if(s.d<=52){s.d=52;s.v=0;s.moving=false}}},
+ reads:function(s,p){var th=s.th*PI/180,a=s.moving?9.81*(Math.sin(th)-IN_MU*Math.cos(th)):0;
+  var st=!s.placed?tr('مش على المستوى','Not on the ramp'):(s.moving?tr('بيتحرك','Sliding'):tr('ساكن','At rest'));
+  return [[tr('الزاوية (θ)','Angle (θ)'),f(s.th,0),'°'],[tr('العجلة (a)','Acceleration (a)'),f(a,2),tr('م/ث²','m/s²')],[tr('السرعة','Speed'),f(s.v,2),tr('م/ث','m/s')],[tr('μ من الزاوية','μ from the angle'),s.muFound==null?'...':f(s.muFound,2),''],[tr('الحالة','State'),st,'']]},
+ touch:{
+  down:function(s,p,x,y){var g=inG;if(!g)return;
+   if(Math.hypot(x-g.ex,y-g.ey)<36){s.drag={k:'end'};return}
+   if(s.placed){var b=inBlk(g,s);if(Math.abs(x-b.x)<30&&Math.abs(y-b.y)<30){s.drag={k:'blk',sx:x,sy:y};return}}
+   if(Math.hypot(x-g.px-g.Lr*.5,y-g.trayY)<44){s.drag={k:'tray',x:x,y:y,sx:x,sy:y}}},
+  move:function(s,p,x,y){var g=inG;if(!s.drag||!g)return;
+   if(s.drag.k==='end'){var d=Math.atan2(g.py-y,Math.max(6,x-g.px))*180/PI;s.th=Math.max(0,Math.min(60,d))}
+   else if(s.drag.k==='blk'){var th=g.th,vx=x-g.px,vy=g.py-y;s.d=Math.max(52,Math.min(g.Lr-30,vx*Math.cos(th)+vy*Math.sin(th)))}
+   else{s.drag.x=x;s.drag.y=y}},
+  up:function(s,p,x,y){var g=inG,d=s.drag;if(!d||!g)return;s.drag=null;
+   if(d.k!=='tray')return;
+   var th=g.th,vx=x-g.px,vy=g.py-y,along=vx*Math.cos(th)+vy*Math.sin(th),perp=Math.abs(vx*Math.sin(th)-vy*Math.cos(th));
+   if(perp<46&&along>10&&along<g.Lr+10){s.placed=true;s.d=Math.max(52,Math.min(g.Lr-30,along));s.v=0;s.moving=false}},
+  cancel:function(s,p){s.drag=null}
+ },
+ draw:function(c,W,H,s,p){inG=inGeo(W,H,s);var g=inG;
+  grid(c,W,H);
+  c.strokeStyle='rgba(255,255,255,.22)';c.lineWidth=2;c.beginPath();c.moveTo(g.px-8,g.py);c.lineTo(g.ex,g.py);c.stroke();
+  c.fillStyle='rgba(47,143,131,.20)';c.beginPath();c.moveTo(g.px,g.py);c.lineTo(g.ex,g.ey);c.lineTo(g.ex,g.py);c.closePath();c.fill();
+  c.strokeStyle=TEAL;c.lineWidth=3;c.beginPath();c.moveTo(g.px,g.py);c.lineTo(g.ex,g.ey);c.stroke();
+  c.strokeStyle='rgba(126,232,214,.55)';c.lineWidth=1.5;c.beginPath();c.arc(g.px,g.py,42,-g.th,0);c.stroke();
+  txt(c,f(s.th,0)+'°',g.px+92,g.py+22,MINT,13,'left');
+  c.fillStyle=(s.drag&&s.drag.k==='end')?MINT:GOLD2;c.beginPath();c.arc(g.ex,g.ey,9,0,7);c.fill();
+  c.strokeStyle='rgba(0,0,0,.4)';c.lineWidth=1.5;c.stroke();
+  if(s.placed){var b=inBlk(g,s),bs=g.bs;
+   c.save();c.translate(b.x,b.y);c.rotate(-g.th);
+   var gr=c.createLinearGradient(-bs/2,0,bs/2,0);gr.addColorStop(0,GOLD);gr.addColorStop(1,'#a07a00');
+   c.fillStyle=gr;c.fillRect(-bs/2,-bs/2,bs,bs*0.72);c.strokeStyle='rgba(0,0,0,.35)';c.lineWidth=1;c.strokeRect(-bs/2,-bs/2,bs,bs*0.72);
+   c.restore();
+   var N=2*9.81*Math.cos(g.th),Wt=2*9.81,k=30/Math.max(Wt,1);
+   arrow(c,b.x,b.y,b.x,b.y+Wt*k,'#ff8a7a',2.5);txt(c,'mg',b.x+8,b.y+Wt*k,'#ff8a7a',10,'left');
+   arrow(c,b.x,b.y,b.x-Math.sin(g.th)*N*k,b.y-Math.cos(g.th)*N*k,MINT,2.5);txt(c,'N',b.x-Math.sin(g.th)*N*k-6,b.y-Math.cos(g.th)*N*k,MINT,10,'right');
+   if(s.moving){var fk=IN_MU*N*k;arrow(c,b.x,b.y,b.x-Math.cos(g.th)*fk,b.y+Math.sin(g.th)*fk,GOLD2,2.5)}}
+  txt(c,'a = g (sin θ − μ cos θ)',W/2,20,GOLD2,tr(13,12));
+  if(!s.placed){
+  c.fillStyle='rgba(255,255,255,.05)';c.fillRect(g.px+g.Lr*.5-40,g.trayY-16,80,32);
+  var dg=c.createLinearGradient(g.px+g.Lr*.5-18,0,g.px+g.Lr*.5+18,0);dg.addColorStop(0,GOLD);dg.addColorStop(1,'#a07a00');
+  c.fillStyle=dg;c.fillRect(g.px+g.Lr*.5-18,g.trayY-13,36,26);
+  txt(c,tr('اسحب الجسم','Drag the block'),g.px+g.Lr*.5,g.trayY-26,MUT,9.5);
+  txt(c,tr('ارفع الطرف، وحط الجسم عليه','Lift the end, then put the block on it'),W/2,H-72,MUT,tr(11,10.5));}
+  if(s.drag&&s.drag.k==='tray'){c.fillStyle=GOLD;c.fillRect(s.drag.x-18,s.drag.y-13,36,26);c.strokeStyle=MINT;c.lineWidth=2;c.strokeRect(s.drag.x-18,s.drag.y-13,36,26)}
+ },
+ });
+
+/* ---- 8. سرعة الصوت في الهوا: أنبوب رنين ---- */
+var SD_V=34300, sdG=null;
+function sdSlope(s){var xs=[],ys=[],i;
+ for(i=0;i<s.rows.length;i++){xs.push(1/s.rows[i].f);ys.push(s.rows[i].L)}
+ if(xs.length<2)return null;var n=xs.length,sx=0,sy=0,sxx=0,sxy=0;
+ for(i=0;i<n;i++){sx+=xs[i];sy+=ys[i];sxx+=xs[i]*xs[i];sxy+=xs[i]*ys[i]}
+ var den=n*sxx-sx*sx;if(Math.abs(den)<1e-9)return null;return (n*sxy-sx*sy)/den}
+EXPS.push({id:'sound',name:['سرعة الصوت في الهوا','Velocity of Sound in Air'],ratio:1.25,
+ ctl:[{id:'f',label:['تردد الشوكة','Fork frequency'],type:'select',opts:[[['256 هرتز','256 Hz'],256],[['320 هرتز','320 Hz'],320],[['384 هرتز','384 Hz'],384],[['480 هرتز','480 Hz'],480],[['512 هرتز','512 Hz'],512]],val:384}],
+ btns:[[['اطرق الشوكة','Strike the fork'],'strike'],[['سجّل الرنين','Record resonance'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(!s.rows){s.rows=[];s.tubeTop=0;s.struck=false;s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.rows=[];s.tubeTop=0;s.struck=false;s.hint='';s.drag=null;return}
+  if(a==='strike'){s.struck=true;s.hint=tr('اسمع الصوت وارفع الأنبوب بالراحة.','Listen, then raise the tube slowly.');return}
+  if(a==='rec'){
+   if(!s.struck){s.hint=tr('اطرق الشوكة الأول.','Strike the fork first.');return}
+   var g=sdG;if(!g){s.hint='';return}
+   var L=s.L, L1=SD_V/(4*p.f), d=Math.abs(L-L1);
+   if(d>1.6){s.hint=tr('لسه مش عند الرنين، كمّل رفع بالراحة.','Not at resonance yet, keep raising slowly.');return}
+   s.rows.push({f:p.f,L:L});if(s.rows.length>5)s.rows.shift();
+   s.hint=tr('اتسجل. غيّر تردد الشوكة وكرّر.','Recorded. Change the fork frequency and repeat.');return}
+ },
+ step:function(s,p,dt){var g=sdG;if(!g)return;
+  var sc=(g.H*0.42)/50;var L=Math.max(0,Math.min(50,(g.wy-s.tubeTop)/sc));s.L=L;
+  var L1=SD_V/(4*p.f);s.amp=s.struck?Math.exp(-Math.pow((L-L1)/1.9,2)):0},
+ reads:function(s,p){var sl=sdSlope(s),v=sl?4*sl:null,L1=SD_V/(4*p.f),L=s.L||0;
+  return [[tr('تردد الشوكة f','Fork frequency f'),f(p.f,0),tr('هرتز','Hz')],
+   [tr('طول عمود الهوا L','Air column L'),f(L,1),tr('سم','cm')],
+   [tr('شدة الصوت','Loudness'),f((s.amp||0)*100,0),'%'],
+   [tr('سرعة الصوت من الرسم','Speed from the graph'),v==null?'...':f(v,0),tr('سم/ث','cm/s')]]},
+ touch:{
+  down:function(s,p,x,y){var g=sdG;if(!g)return;
+   if(Math.abs(x-g.cx)<26&&y>g.tubeTop-6&&y<g.vb){s.drag={k:'tube',dy:y-s.tubeTop};return}},
+  move:function(s,p,x,y){var g=sdG;if(!s.drag||!g)return;
+   s.tubeTop=Math.max(g.top,Math.min(g.wy-2,y-s.drag.dy))},
+  up:function(s,p,x,y){s.drag=null},cancel:function(s,p){s.drag=null}
+ },
+ draw:function(c,W,H,s,p){
+  var cx=W*.32,vw=W*.34,vx=cx-vw/2,vt=H*.40,vb=H*.62,wy=H*.47,top=H*.06;
+  var sc=(H*0.42)/50;sdG={cx:cx,vx:vx,vt:vt,vb:vb,wy:wy,top:top,H:H};
+  grid(c,W,H);
+  c.fillStyle='rgba(63,179,164,.26)';c.fillRect(vx,wy,vw,vb-wy);
+  c.strokeStyle='rgba(255,255,255,.42)';c.lineWidth=2.5;c.beginPath();c.moveTo(vx,vt);c.lineTo(vx,vb);c.lineTo(vx+vw,vb);c.lineTo(vx+vw,vt);c.stroke();
+  c.strokeStyle='rgba(126,232,214,.8)';c.lineWidth=1.5;c.beginPath();c.moveTo(vx+2,wy);c.lineTo(vx+vw-2,wy);c.stroke();
+  txt(c,tr('ماء','water'),vx+vw/2,vb-8,MUT,9.5);
+  var tt=s.tubeTop,tw=W*.13;
+  c.fillStyle='rgba(255,255,255,.06)';c.fillRect(cx-tw/2,tt,tw,vb-tt);
+  c.strokeStyle='rgba(255,255,255,.55)';c.lineWidth=2;c.strokeRect(cx-tw/2,tt,tw,vb-tt);
+  c.strokeStyle=MINT;c.lineWidth=1;c.setLineDash([3,3]);c.beginPath();c.moveTo(cx-tw/2-8,tt);c.lineTo(cx+tw/2+8,tt);c.stroke();c.setLineDash([]);
+  var L=Math.max(0,Math.min(50,(wy-tt)/sc));
+  txt(c,'L = '+f(L,1)+tr(' سم',' cm'),cx-tw/2-10,tt+4,GOLD2,11,'right');
+  for(var i=1;i<=5;i++){var yy=wy-i*10*sc;if(yy<top)break;c.strokeStyle='rgba(255,255,255,.12)';c.beginPath();c.moveTo(cx-tw/2,yy);c.lineTo(cx-tw/2+7,yy);c.stroke();txt(c,f(i*10,0),cx-tw/2-6,yy+3.5,MUT,8,'right')}
+  // fork
+  var fx=W*.72,fy=H*.12;
+  c.strokeStyle=s.struck?GOLD2:'#8aa3a0';c.lineWidth=4;c.beginPath();c.moveTo(fx-14,fy);c.lineTo(fx-14,fy+34);c.moveTo(fx+14,fy);c.lineTo(fx+14,fy+34);c.stroke();
+  c.lineWidth=5;c.beginPath();c.moveTo(fx-14,fy+34);c.lineTo(fx+14,fy+34);c.stroke();
+  c.beginPath();c.moveTo(fx,fy+34);c.lineTo(fx,fy+52);c.stroke();
+  if(s.struck){c.strokeStyle='rgba(126,232,214,.55)';c.lineWidth=1.5;
+   for(var k=0;k<3;k++){c.beginPath();c.arc(fx,fy+20,20+k*9,-0.9,0.9);c.stroke();c.beginPath();c.arc(fx,fy+20,20+k*9,PI-0.9,PI+0.9);c.stroke()}}
+  txt(c,f(p.f,0)+tr(' هرتز',' Hz'),fx,fy+70,MUT,10);
+  // loudness bar
+  var bx=W*.86,by=H*.10,bh=H*.34,amp=s.amp||0;
+  c.fillStyle='rgba(255,255,255,.07)';c.fillRect(bx,by,10,bh);
+  c.fillStyle=amp>0.75?MINT:'#3f7f76';c.fillRect(bx,by+bh*(1-amp),10,bh*amp);
+  txt(c,tr('الرنين','resonance'),bx+5,by-6,MUT,8.5);
+  // table
+  var tx=W*.04,tw2=W*.92,ty2=H-118,rh=14;
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty2,tw2,rh*4);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty2,tw2,rh*4);
+  var cols=[tx+tw2*.13,tx+tw2*.38,tx+tw2*.62,tx+tw2*.86],hd=['f (Hz)','L1 (cm)','1/f (s)','4fL1 (cm/s)'];
+  for(var q=0;q<4;q++)txt(c,hd[q],cols[q],ty2+rh*.72,MUT,9,'center');
+  for(var j=0;j<3;j++){var r=s.rows[j],yy2=ty2+rh*(j+1.72);
+   txt(c,r?f(r.f,0):'-',cols[0],yy2,r?INK:MUT,9.5,'center');
+   txt(c,r?f(r.L,1):'-',cols[1],yy2,r?INK:MUT,9.5,'center');
+   txt(c,r?f(1/r.f,5):'-',cols[2],yy2,r?INK:MUT,9.5,'center');
+   txt(c,r?f(4*r.f*r.L,0):'-',cols[3],yy2,r?MINT:MUT,9.5,'center')}
+  if(s.hint)txt(c,s.hint,W/2,H-42,'#ff9d8a',tr(9.2,8.8));
+  txt(c,tr('اسحب الأنبوب لفوق ولتحت','Drag the tube up and down'),W/2,H-16,MUT,tr(9.5,9));
+ },
+ });
+
+/* ---- 9. التوتر السطحي بطريقة ياجر ---- */
+var JG_G=980, JG_R=.11, jgG=null;
+function jgFit(s){var n=s.rows.length;if(n<2)return null;
+ var sx=0,sy=0,sxx=0,sxy=0,i;for(i=0;i<n;i++){var r=s.rows[i];sx+=r.h1;sy+=r.h2;sxx+=r.h1*r.h1;sxy+=r.h1*r.h2}
+ var den=n*sxx-sx*sx;if(Math.abs(den)<1e-9)return null;var sl=(n*sxy-sx*sy)/den;return{sl:sl,b:(sy-sl*sx)/n}}
+EXPS.push({id:'jaeger',name:['التوتر السطحي (ياجر)','Surface Tension by Jaeger'],ratio:1.25,
+ ctl:[],
+ btns:[[['سجّل القراءة','Record reading'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(!s.rows){s.rows=[];s.h1=3;s.h2=0;s.hint='';s.bub=0}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.rows=[];s.h1=3;s.h2=0;s.hint='';s.bub=0;s.drag=null;return}
+  if(a==='rec'){
+   var r=0.06*(Math.random()-0.5);
+   s.h2=s.h1+1.335+r;
+   s.rows.push({h1:s.h1,h2:s.h2});if(s.rows.length>5)s.rows.shift();
+   s.hint=tr('اتسجل. غيّر العمق h1 وكرّر.','Recorded. Change the depth h1 and repeat.');return}
+ },
+ step:function(s,p,dt){s.bub=(s.bub+dt*1.2)%1},
+ reads:function(s,p){var f1=jgFit(s),g=null;
+  if(f1)g=1.0*f1.b*JG_G*1.0*JG_R/2;
+  return [[tr('عمق الشعيرة h1','Capillary depth h1'),f(s.h1,2),tr('سم','cm')],
+   [tr('فرق المانومتر h2','Manometer difference h2'),f(s.h2,2),tr('سم','cm')],
+   [tr('الميل','Slope'),f1?f(f1.sl,2):'...',''],
+   [tr('الجزء المقطوع b','Intercept b'),f1?f(f1.b,2):'...',tr('سم','cm')],
+   [tr('التوتر السطحي γ','Surface tension γ'),g==null?'...':f(g,1),tr('داين/سم','dyne/cm')]]},
+ touch:{
+  down:function(s,p,x,y){var g=jgG;if(!g)return;
+   if(Math.abs(x-g.cx)<22&&y>g.top&&y<g.wy+10){s.drag={k:'cap',dy:y-(g.wy-s.h1*g.sc)};return}},
+  move:function(s,p,x,y){var g=jgG;if(!s.drag||!g)return;
+   var d=((y-s.drag.dy)-g.wy)/g.sc;s.h1=Math.max(.5,Math.min(6,d))},
+  up:function(s,p,x,y){s.drag=null},cancel:function(s,p){s.drag=null}
+ },
+ draw:function(c,W,H,s,p){
+  var cx=W*.30,vt=H*.16,vb=H*.60,vw=W*.34,vx=cx-vw/2,wy=H*.42,sc=H*.028;
+  var mx=W*.74,mw=W*.16,mtop=H*.20,mbot=H*.56;
+  jgG={cx:cx,vx:vx,vt:vt,vb:vb,wy:wy,top:vt,sc:sc};
+  grid(c,W,H);
+  c.fillStyle='rgba(63,179,164,.26)';c.fillRect(vx,wy,vw,vb-wy);
+  c.strokeStyle='rgba(255,255,255,.42)';c.lineWidth=2.5;c.beginPath();c.moveTo(vx,vt);c.lineTo(vx,vb);c.lineTo(vx+vw,vb);c.lineTo(vx+vw,vt);c.stroke();
+  c.strokeStyle='rgba(126,232,214,.8)';c.lineWidth=1.5;c.beginPath();c.moveTo(vx+2,wy);c.lineTo(vx+vw-2,wy);c.stroke();
+  var capY=wy+s.h1*sc;
+  c.strokeStyle='#cfe0dd';c.lineWidth=3;c.beginPath();c.moveTo(cx,vt);c.lineTo(cx,capY);c.stroke();
+  c.fillStyle=MINT;c.beginPath();c.arc(cx,capY,4,0,7);c.fill();
+  var br=3+7*s.bub;c.strokeStyle='rgba(126,232,214,.75)';c.lineWidth=1.5;c.beginPath();c.arc(cx,capY+br,br,0,7);c.stroke();
+  txt(c,'h1 = '+f(s.h1,2),cx+10,capY+4,GOLD2,11,'left');
+  for(var i=1;i<=6;i++){var yy=wy+i*sc;c.strokeStyle='rgba(255,255,255,.12)';c.beginPath();c.moveTo(vx,yy);c.lineTo(vx+7,yy);c.stroke();txt(c,f(i,0),vx-6,yy+3.5,MUT,8,'right')}
+  // manometer
+  c.strokeStyle='rgba(255,255,255,.45)';c.lineWidth=2;c.beginPath();c.moveTo(mx,mtop);c.lineTo(mx,mbot);c.lineTo(mx+mw,mbot);c.lineTo(mx+mw,mtop);c.stroke();
+  var hh=Math.max(0,s.h2)*sc*.55,base=mbot-14;
+  c.fillStyle='rgba(224,168,0,.45)';c.fillRect(mx+3,base-hh,8,hh);
+  c.fillRect(mx+mw-11,base-4,8,4);
+  c.strokeStyle=GOLD2;c.lineWidth=1;c.beginPath();c.moveTo(mx+3,base-hh);c.lineTo(mx+mw-3,base-hh);c.stroke();
+  txt(c,'h2 = '+f(s.h2,2),mx+mw/2,mtop-8,MUT,10);
+  var ft=jgFit(s);
+  var tx=W*.04,tw2=W*.92,ty2=H-112,rh=14;
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty2,tw2,rh*4);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty2,tw2,rh*4);
+  var cols=[tx+tw2*.28,tx+tw2*.75];
+  txt(c,'h1 (cm)',cols[0],ty2+rh*.72,MUT,9,'center');txt(c,'h2 (cm)',cols[1],ty2+rh*.72,MUT,9,'center');
+  for(var j=0;j<3;j++){var r=s.rows[j],yy3=ty2+rh*(j+1.72);
+   txt(c,r?f(r.h1,2):'-',cols[0],yy3,r?INK:MUT,9.5,'center');
+   txt(c,r?f(r.h2,2):'-',cols[1],yy3,r?MINT:MUT,9.5,'center')}
+  if(s.hint)txt(c,s.hint,W/2,H-38,'#ff9d8a',tr(9.2,8.8));
+  txt(c,tr('اسحب الشعيرة لتحدد عمقها','Drag the capillary to set its depth'),W/2,H-14,MUT,tr(9.5,9));
+ },
+ });
+
+EXPL.sound={ar:['<p>الصوت موجة طولية بتنتشر في الهوا بسرعة v. لما الشوكة بتتطرق فوق أنبوب مقفول من تحت (سطح الماء)، الموجة بترتد وبتعمل موجة واقفة، والرنين بيحصل لما طول عمود الهوا يساوي ربع الطول الموجي.</p><div class="formula">v = f λ     ,     L₁ = λ/4 = v/(4f)</div><p>يعني لكل شوكة ترددها f في طول رنين أول L₁. ولو رسمنا L₁ مع 1/f، الميل بيساوي v/4:</p><div class="formula">v = 4 × slope</div>','اطرق شوكة 384 هرتز وارفع الأنبوب بالراحة لحد ما شدة الصوت توصل لأعلى قيمة، وسجّل الطول. كرّر مع كل تردد، وبعدين شوف v من ميل الرسم.'],en:['<p>Sound is a longitudinal wave travelling in air at speed v. With a tube closed at the bottom by the water surface, the wave reflects and forms a standing wave; resonance happens when the air column equals a quarter wavelength.</p><div class="formula">v = f λ     ,     L₁ = λ/4 = v/(4f)</div><p>So each fork of frequency f has a first resonance length L₁. A plot of L₁ against 1/f has slope v/4:</p><div class="formula">v = 4 × slope</div>','Strike the 384 Hz fork and raise the tube slowly until the loudness peaks, then record the length. Repeat for each frequency and read v from the slope.']};
+EXPL.jaeger={ar:['<p>سطح السائل بيتصرف كغشاء مشدود، والتوتر السطحي γ هو القوة على وحدة الطول. في طريقة ياجر بنكوّن فقاعة عند طرف شعيرة مغمورة لعمق h₁، وبنقيس فرق المانومتر h₂ لحظة ما الفقاعة تسيب.</p><div class="formula">h₂ = (d₁/d₂) h₁ + 2γ / (g d₂ r)</div><p>الميل بيساوي d₁/d₂، والجزء المقطوع b بيساوي 2γ/(g d₂ r)، يعني:</p><div class="formula">γ = b · g · d₂ · r / 2</div>','غيّر عمق الشعيرة h₁ وسجّل h₂ كل مرة، وبعدين اطلع الميل والجزء المقطوع، ومنهم γ. لو السائل ماء المفروض تطلع حوالي 72 داين/سم.'],en:['<p>A liquid surface behaves like a stretched membrane, and the surface tension γ is the force per unit length. In Jaeger\'s method a bubble is blown at the tip of a capillary dipped to a depth h₁, and the manometer difference h₂ is read just before the bubble breaks away.</p><div class="formula">h₂ = (d₁/d₂) h₁ + 2γ / (g d₂ r)</div><p>The slope is d₁/d₂ and the intercept b is 2γ/(g d₂ r), so:</p><div class="formula">γ = b · g · d₂ · r / 2</div>','Change the capillary depth h₁ and record h₂ each time, then take the slope and intercept and get γ. For water it should come out near 72 dyne/cm.']};
+/* ---- 10. الحرارة النوعية بالطريقة المختلطة ---- */
+var SH_MC=60,SH_SC=.093,SH_MW=100,SH_MS=50,SH_T1=25,SH_T2=98,SH_ST=.113,shG=null;
+function shT3(){var A=SH_MW*1+SH_MC*SH_SC,B=SH_MS*SH_ST;return (A*SH_T1+B*SH_T2)/(A+B)}
+EXPS.push({id:'specheat',name:['الحرارة النوعية','Specific Heat Capacity'],ratio:1.25,
+ ctl:[],
+ btns:[[['سخّن','Heat'],'heat'],[['افتح الأنبوب','Drop the balls'],'drop'],[['سجّل','Record'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.th2===undefined){s.th2=SH_T1;s.th3=SH_T1;s.phase='idle';s.cx=0;s.dropped=false;s.rec=false;s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.th2=SH_T1;s.th3=SH_T1;s.phase='idle';s.cx=0;s.dropped=false;s.rec=false;s.hint='';s.drag=null;return}
+  if(a==='heat'){s.phase='heat';s.hint=tr('سخّن لحد ما الحرارة تثبت عند θ2.','Heat until the temperature settles at θ2.');return}
+  if(a==='drop'){
+   if(s.phase!=='heat'||s.th2<SH_T2-.5){s.hint=tr('سخّن الجسم لحد θ2 الأول.','Heat the solid to θ2 first.');return}
+   if(s.cx<.55){s.hint=tr('حرّك الكالوريمتر تحت الأنبوب الأول.','Move the calorimeter under the tube first.');return}
+   s.dropped=true;s.phase='mix';return}
+  if(a==='rec'){
+   if(!s.dropped){s.hint=tr('سخّن ونزّل الكور الأول.','Heat the solid and drop it first.');return}
+   s.rec=true;s.hint='';return}
+ },
+ step:function(s,p,dt){
+  if(s.phase==='heat'&&s.th2<SH_T2)s.th2=Math.min(SH_T2,s.th2+dt*26);
+  if(s.phase==='mix'){var t3=shT3();if(s.th3<t3)s.th3=Math.min(t3,s.th3+dt*4.5)}
+ },
+ reads:function(s,p){var sval=s.rec?((SH_MW*1+SH_MC*SH_SC)*(s.th3-SH_T1))/(SH_MS*(SH_T2-s.th3)):null;
+  return [[tr('حرارة الماء θ1','Water temperature θ1'),f(SH_T1,0),'°C'],
+   [tr('حرارة الجسم θ2','Solid temperature θ2'),f(s.th2,0),'°C'],
+   [tr('حرارة الخليط θ3','Mixture temperature θ3'),s.dropped?f(s.th3,1):'...','°C'],
+   [tr('الحرارة النوعية s','Specific heat s'),sval==null?'...':f(sval,3),tr('كالوري/جم°','cal/g°C')]]},
+ touch:{
+  down:function(s,p,x,y){var g=shG;if(!g)return;
+   if(Math.abs(x-g.calx)<50&&y>g.cyt-30&&y<g.cyb+10){s.drag={k:'cal',sx:x,c0:s.cx};return}},
+  move:function(s,p,x,y){var g=shG;if(!s.drag||!g)return;
+   s.cx=Math.max(0,Math.min(1,s.drag.c0+(x-s.drag.sx)/(g.W*.55)))},
+  up:function(s,p,x,y){s.drag=null},cancel:function(s,p){s.drag=null}
+ },
+ draw:function(c,W,H,s,p){
+  var hx=W*.24,ht=H*.10,hb=H*.50,hw=W*.13;
+  var calx=W*.28+s.cx*W*.52, cyt=H*.60,cyb=H*.76,cw=W*.30;
+  shG={hx:hx,ht:ht,hb:hb,calx:calx,cyt:cyt,cyb:cyb,W:W};
+  grid(c,W,H);
+  c.fillStyle='rgba(255,255,255,.05)';c.fillRect(hx-hw/2,ht,hw,hb-ht);
+  c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2;c.strokeRect(hx-hw/2,ht,hw,hb-ht);
+  var fh=(hb-ht)*(s.th2-SH_T1)/(SH_T2-SH_T1);
+  c.fillStyle=s.th2>60?'rgba(255,120,80,.35)':'rgba(255,255,255,.06)';
+  c.fillRect(hx-hw/2+3,hb-fh,hw-6,fh);
+  c.fillStyle='#ff9d5c';c.beginPath();c.moveTo(hx,hb+4);c.lineTo(hx-7,hb+20);c.lineTo(hx+7,hb+20);c.closePath();c.fill();
+  c.fillStyle='#ffd166';c.beginPath();c.moveTo(hx,hb+8);c.lineTo(hx-4,hb+18);c.lineTo(hx+4,hb+18);c.closePath();c.fill();
+  txt(c,'θ2 = '+f(s.th2,0)+'°',hx,hb+38,GOLD2,11);
+  c.strokeStyle='#cfe0dd';c.lineWidth=2;c.beginPath();c.moveTo(hx+hw/2+8,ht+8);c.lineTo(hx+hw/2+8,hb-6);c.stroke();
+  c.fillStyle='#ff8a7a';c.fillRect(hx+hw/2+6,hb-6-fh,4,fh);
+  c.fillStyle='rgba(63,179,164,.28)';c.fillRect(calx-cw/2,cyt+10,cw,cyb-cyt-10);
+  c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2.5;c.beginPath();c.moveTo(calx-cw/2,cyt);c.lineTo(calx-cw/2,cyb);c.lineTo(calx+cw/2,cyb);c.lineTo(calx+cw/2,cyt);c.stroke();
+  var tt=s.dropped?s.th3:SH_T1,th=(cyb-cyt-6)*(tt-SH_T1)/(SH_T2-SH_T1);
+  c.strokeStyle='#cfe0dd';c.lineWidth=2;c.beginPath();c.moveTo(calx+8,cyt-14);c.lineTo(calx+8,cyb-8);c.stroke();
+  c.fillStyle='#ff8a7a';c.fillRect(calx+6,cyb-8-th,4,th);
+  txt(c,'θ1 = '+f(SH_T1,0)+'°',calx-cw/2,cyb+16,MUT,10,'left');
+  if(s.dropped){for(var i=0;i<5;i++){c.fillStyle='#7b8590';c.beginPath();c.arc(calx-cw/4+i*cw/8,cyb-9,4,0,7);c.fill()}}
+  if(!s.dropped&&s.cx<.55)txt(c,tr('اسحب الكالوريمتر تحت الأنبوب','Drag the calorimeter under the tube'),calx,cyt-24,MUT,tr(9.5,9));
+  var tx=W*.04,tw2=W*.92,ty2=H-108,rh=14;
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty2,tw2,rh*4);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty2,tw2,rh*4);
+  var cols=[tx+tw2*.25,tx+tw2*.75],rows=[[tr('كتلة الكالوريمتر mc','Calorimeter mc'),f(SH_MC,0)+' g'],
+   [tr('كتلة الماء mw','Water mw'),f(SH_MW,0)+' g'],[tr('كتلة الجسم ms','Solid ms'),f(SH_MS,0)+' g']];
+  for(var j=0;j<3;j++){var yy=ty2+rh*(j+1.72);
+   txt(c,rows[j][0],cols[0],yy,INK,9,'center');txt(c,rows[j][1],cols[1],yy,MINT,9.5,'center')}
+  if(s.hint)txt(c,s.hint,W/2,H-36,'#ff9d8a',tr(9.2,8.8));
+  txt(c,'s = (mw·sw + mc·sc)(θ3 − θ1) / ms(θ2 − θ3)',W/2,H-14,GOLD2,10.5);
+ },
+ });
+EXPL.specheat={ar:['<p>لو حطينا جسم ساخن في ماء بارد، الحرارة اللي بيسيبها الجسم بتساوي الحرارة اللي بياخدها الماء والكالوريمتر، لحد ما الاتنين يوصلوا لنفس الحرارة θ3.</p><div class="formula">ms·s·(θ2 − θ3) = (mw·sw + mc·sc)(θ3 − θ1)</div><div class="formula">s = (mw·sw + mc·sc)(θ3 − θ1) / ms(θ2 − θ3)</div><p>حيث sw = 1 للماء، وsc = 0.093 للنحاس.</p>','سخّن الجسم في المسخن لحد 98°، وحرّك الكالوريمتر تحته، وبعدين نزّل الكور في الماء وقلّب. سجّل θ3 واحسب s.'],en:['<p>If a hot solid is dropped into cold water, the heat it loses equals the heat the water and the calorimeter gain, until both reach the same temperature θ3.</p><div class="formula">ms·s·(θ2 − θ3) = (mw·sw + mc·sc)(θ3 − θ1)</div><div class="formula">s = (mw·sw + mc·sc)(θ3 − θ1) / ms(θ2 − θ3)</div><p>with sw = 1 for water and sc = 0.093 for copper.</p>','Heat the solid in the hypsometer to 98°, slide the calorimeter under it, then drop the balls into the water and stir. Record θ3 and work out s.']};
+/* ---- 11. قانون نيوتن للتبريد ---- */
+var CO_TR=25,CO_T0=80,CO_K=.055,coG=null;
+EXPS.push({id:'cooling',name:['قانون نيوتن للتبريد','Newton\'s Law of Cooling'],ratio:1.25,
+ ctl:[],
+ btns:[[['سخّن','Heat to 80°'],'heat'],[['سجّل نقطة','Record point'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.th===undefined){s.th=CO_TR;s.t=0;s.rows=[];s.on=false;s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.th=CO_TR;s.t=0;s.rows=[];s.on=false;s.hint='';return}
+  if(a==='heat'){s.th=CO_T0;s.t=0;s.rows=[];s.on=true;s.hint=tr('التبريد بدأ، سجّل كل دقيقة.','Cooling started, record every minute.');return}
+  if(a==='rec'){
+   if(!s.on){s.hint=tr('سخّن الماء الأول.','Heat the water first.');return}
+   var last=s.rows[s.rows.length-1];
+   if(last&&Math.abs(last.t-s.t)<20){s.hint=tr('استنى دقيقة على الأقل بين القياسين.','Wait at least a minute between readings.');return}
+   s.rows.push({t:s.t,th:s.th});s.hint='';return}
+ },
+ step:function(s,p,dt){
+  if(s.on){s.t+=dt*60;
+   s.th=CO_TR+(s.th-CO_TR)*Math.exp(-CO_K*dt);
+   if(s.th<=40.5){s.th=40.5;s.on=false}}
+ },
+ reads:function(s,p){
+  var r=s.rows,n=r.length,rate=null,dif=null,kk=null;
+  if(n>=2){var a=r[n-2],b=r[n-1];var dtt=(b.t-a.t)/60;if(dtt>0){rate=(a.th-b.th)/dtt;dif=(a.th+b.th)/2-CO_TR;if(dif>0.2)kk=rate/dif}}
+  return [[tr('الزمن t','Time t'),f(s.t/60,1)+' '+tr('د','min'),''],
+   [tr('حرارة الماء θ','Water temperature θ'),f(s.th,1),'°C'],
+   [tr('حرارة الغرفة θr','Room temperature θr'),f(CO_TR,0),'°C'],
+   [tr('الفرق θ − θr','Difference θ − θr'),f(s.th-CO_TR,1),'°C'],
+   [tr('معدل التبريد','Cooling rate'),rate==null?'...':f(rate,2),tr('°C/د','°C/min')],
+   [tr('ثابت التبريد k','Cooling constant k'),kk==null?'...':f(kk,4),tr('لكل دقيقة','per min')]]},
+ touch:{down:function(s,p,x,y){},move:function(s,p,x,y){},up:function(s,p,x,y){},cancel:function(s,p){}},
+ draw:function(c,W,H,s,p){
+  grid(c,W,H);
+  var gx=W*.14,gy=H*.10,gw=W*.72,gh=H*.46;
+  var tmax=14,thmin=20,thmax=85;
+  function X(t){return gx+gw*(t/tmax)}
+  function Y(th){return gy+gh*(1-(th-thmin)/(thmax-thmin))}
+  c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1.5;
+  c.beginPath();c.moveTo(gx,gy);c.lineTo(gx,gy+gh);c.lineTo(gx+gw,gy+gh);c.stroke();
+  for(var i=0;i<=4;i++){var yv=gy+gh*i/4;c.beginPath();c.moveTo(gx-4,yv);c.lineTo(gx,yv);c.stroke();
+   txt(c,f(thmax-(thmax-thmin)*i/4,0),gx-10,yv+3.5,MUT,8,'right')}
+  for(var j=0;j<=7;j++){var xv=gx+gw*j/7;c.beginPath();c.moveTo(xv,gy+gh);c.lineTo(xv,gy+gh+4);c.stroke();
+   txt(c,f(tmax*j/7,0),xv,gy+gh+15,MUT,8)}
+  txt(c,tr('الزمن (دقيقة)','time (min)'),gx+gw/2,gy+gh+28,MUT,9);
+  txt(c,tr('θ °C','θ °C'),gx-2,gy-8,MUT,9);
+  c.setLineDash([4,4]);c.strokeStyle='rgba(255,255,255,.25)';
+  c.beginPath();c.moveTo(gx,Y(CO_TR));c.lineTo(gx+gw,Y(CO_TR));c.stroke();c.setLineDash([]);
+  txt(c,'θr',gx+gw+4,Y(CO_TR)+3,MUT,9);
+  if(s.rows.length>1){c.strokeStyle=MINT;c.lineWidth=2;c.beginPath();
+   for(var m=0;m<s.rows.length;m++){var q=s.rows[m];var px=X(Math.min(q.t/60,tmax)),py=Y(q.th);m?c.lineTo(px,py):c.moveTo(px,py)}c.stroke()}
+  for(var m2=0;m2<s.rows.length;m2++){var q2=s.rows[m2];c.fillStyle=GOLD2;c.beginPath();c.arc(X(Math.min(q2.t/60,tmax)),Y(q2.th),3.5,0,7);c.fill()}
+  if(s.on){c.fillStyle='#ff8a7a';c.beginPath();c.arc(X(Math.min(s.t/60,tmax)),Y(s.th),5,0,7);c.fill()}
+  var tx=W*.06,tw=W*.88,ty=H*.68,rh=15;
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty,tw,rh*4);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty,tw,rh*4);
+  var cx=[tx+tw*.22,tx+tw*.58,tx+tw*.85];
+  txt(c,tr('الزمن','time'),cx[0],ty+11,GOLD2,9);txt(c,'θ',cx[1],ty+11,GOLD2,9);txt(c,'θ−θr',cx[2],ty+11,GOLD2,9);
+  for(var k2=1;k2<=3;k2++){var rr=s.rows[s.rows.length-k2];if(!rr)break;var yy=ty+rh*(1.8+k2-1+1);
+   txt(c,f(rr.t/60,1),cx[0],yy,INK,9.5);txt(c,f(rr.th,1),cx[1],yy,INK,9.5);txt(c,f(rr.th-CO_TR,1),cx[2],yy,INK,9.5)}
+  if(s.hint)txt(c,s.hint,W/2,H-32,'#ff9d8a',tr(9.2,8.8));
+  txt(c,'−dθ/dt ∝ (θ − θr)',W/2,H-12,GOLD2,10.5);
+ },
+ });
+EXPL.cooling={ar:['<p>معدل فقدان الجسم للحرارة بيتناسب مع الفرق بين حرارته وحرارة الوسط:</p><div class="formula">−dθ/dt = k (θ − θr)</div><p>كل ما الفرق يقل، التبريد يبطأ، ومنحنى التبريد بيبقى أسي.</p>','سخّن الماء لحد 80°، سيب الكالوريمتر في الحاضنة بعيد عن الهوا، وسجّل الحرارة كل دقيقة لحد 40°. ارسم θ مع الزمن وخد المماسات، وبعدين ارسم −dθ/dt مع (θ−θr)؛ لو طلع خط مستقيم بيعدي من نقطة الأصل يبقى القانون متحقق.'],en:['<p>The rate at which a body loses heat is proportional to the difference between its temperature and the surroundings:</p><div class="formula">−dθ/dt = k (θ − θr)</div><p>The smaller the difference, the slower the cooling, so the cooling curve is exponential.</p>','Heat the water to about 80°, put the calorimeter in the enclosure away from draughts, and record the temperature every minute down to about 40°. Plot θ against time, draw tangents, then plot −dθ/dt against (θ − θr). A straight line through the origin verifies the law.']};
+/* ---- 12. المكافئ الميكانيكي للحرارة (جول) ---- */
+var JO_MC=60,JO_MW=100,JO_I=1,joG=null;
+function joC(){return JO_MW*1+JO_MC*.093}
+EXPS.push({id:'joule',name:['المكافئ الميكانيكي للحرارة','Joule\'s Equivalent of Heat'],ratio:1.25,
+ ctl:[{id:'V',label:['فرق الجهد V','Voltage V'],type:'range',min:2,max:6,step:.5,val:4}],
+ btns:[[['وصّل الدائرة','Connect circuit'],'conn'],[['شغّل','Switch on'],'on'],[['سجّل','Record'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.th===undefined){s.conn=false;s.on=false;s.t=0;s.th=25;s.Ti=25;s.rec=false;s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.conn=false;s.on=false;s.t=0;s.th=25;s.Ti=25;s.rec=false;s.hint='';return}
+  if(a==='conn'){s.conn=true;s.hint=tr('الدائرة اتوصلت، اضبط V وشغّل.','Circuit connected, set V and switch on.');return}
+  if(a==='on'){if(!s.conn){s.hint=tr('وصّل الدائرة الأول.','Connect the circuit first.');return}
+   if(!s.on){s.on=true;s.Ti=s.th;s.t=0;s.rec=false;s.hint=tr('سجّل لما الحرارة تزيد حوالي 5°.','Record once the rise reaches about 5°.');return}
+   s.on=false;return}
+  if(a==='rec'){if(!s.on&&s.t<1){s.hint=tr('شغّل التيار الأول.','Switch the current on first.');return}
+   s.rec=true;s.on=false;s.hint='';return}
+ },
+ step:function(s,p,dt){
+  if(s.on){var sp=60;s.t+=dt*sp;s.th+=dt*sp*(p.V*JO_I)/(joC()*4.186)}
+ },
+ reads:function(s,p){
+  var dT=s.th-s.Ti,J=s.rec?(p.V*JO_I*s.t)/(joC()*dT):null;
+  return [[tr('شدة التيار I','Current I'),f(JO_I,1),'A'],
+   [tr('فرق الجهد V','Voltage V'),f(p.V,1),'V'],
+   [tr('الزمن t','Time t'),f(s.t,0),'s'],
+   [tr('الحرارة الابتدائية Ti','Initial temperature Ti'),f(s.Ti,1),'°C'],
+   [tr('الحرارة النهائية Tf','Final temperature Tf'),f(s.th,1),'°C'],
+   [tr('الارتفاع ΔT','Rise ΔT'),f(dT,2),'°C'],
+   [tr('المكافئ J','Equivalent J'),J==null?'...':f(J,2),'J/cal']]},
+ touch:{down:function(s,p,x,y){},move:function(s,p,x,y){},up:function(s,p,x,y){},cancel:function(s,p){}},
+ draw:function(c,W,H,s,p){
+  grid(c,W,H);
+  var bx=W*.16,by=H*.10,bw=W*.44,bh=H*.30;
+  c.strokeStyle='rgba(255,255,255,.45)';c.lineWidth=2;c.strokeRect(bx,by,bw,bh);
+  c.fillStyle='rgba(63,179,164,.18)';c.fillRect(bx+2,by+bh*.42,bw-4,bh*.56);
+  var fh=(bh*.5)*(s.th-25)/12;
+  c.fillStyle='rgba(255,138,122,.4)';c.fillRect(bx+4,by+bh-4-fh,bw-8,fh);
+  c.strokeStyle='#ffd166';c.lineWidth=3;
+  c.beginPath();c.moveTo(bx+bw*.25,by+bh*.62);c.lineTo(bx+bw*.25,by+bh*.88);
+  c.moveTo(bx+bw*.25,by+bh*.75);c.lineTo(bx+bw*.75,by+bh*.75);
+  c.moveTo(bx+bw*.75,by+bh*.62);c.lineTo(bx+bw*.75,by+bh*.88);c.stroke();
+  txt(c,tr('الكالوريمتر والملف','calorimeter + coil'),bx+bw/2,by-8,MUT,9);
+  var gx=bx,gy=by+bh+34,gw=bw,gh=H*.20;
+  c.strokeStyle='rgba(255,255,255,.3)';c.lineWidth=1.5;c.beginPath();c.moveTo(gx,gy);c.lineTo(gx,gy+gh);c.lineTo(gx+gw,gy+gh);c.stroke();
+  var dmax=8,thmin=25,thmax=33;
+  c.strokeStyle=s.on?'#ffb37a':MINT;c.lineWidth=2;c.beginPath();
+  for(var i=0;i<=40;i++){var tt=s.on?Math.min(i/40*s.t,s.t):Math.min(i/40*s.t,s.t);
+   var th=thmin+(tt/1)*(p.V*JO_I)/(joC()*4.186);if(th>thmax)th=thmax;
+   var px=gx+gw*(tt/600),py=gy+gh*(1-(th-thmin)/(thmax-thmin));i?c.lineTo(px,py):c.moveTo(px,py)}
+  c.stroke();
+  txt(c,tr('t (s)','t (s)'),gx+gw/2,gy+gh+15,MUT,9);txt(c,'T °C',gx-4,gy+8,MUT,9,'right');
+  var ry=H*.72;
+  txt(c,'mc = '+JO_MC+' g',W*.30,ry,INK,10);txt(c,'mw = '+JO_MW+' g',W*.68,ry,INK,10);
+  txt(c,'I = 1 A   V = '+f(p.V,1)+' V',W/2,ry+20,INK,10);
+  if(s.hint)txt(c,s.hint,W/2,H-30,'#ff9d8a',tr(9.2,8.8));
+  txt(c,'J = V·I·t / [(mw·cw + mc·cc)·ΔT]',W/2,H-10,GOLD2,10);
+ },
+ });
+EXPL.joule={ar:['<p>الطاقة الكهربية اللي بتتحول لحرارة بتساوي الحرارة اللي بياخدها الماء والكالوريمتر:</p><div class="formula">V·I·t = (mw·cw + mc·cc)·ΔT · J</div><div class="formula">J = V·I·t / [(mw·cw + mc·cc)·ΔT]</div><p>والقيمة المعروفة J ≈ 4.18 جول/كالوري.</p>','وصّل الدائرة، وزن الكالوريمتر mc وضيف ماء ووزن mw، سجّل Ti، اضبط V = ثابت وI = 1 أمبير بالريوستات، وشغّل الساعة مع التيار. سجّل الزمن اللي الحرارة فيه تزيد حوالي 5°، واحسب J.'],en:['<p>The electrical energy converted to heat equals the heat taken by the water and the calorimeter:</p><div class="formula">V·I·t = (mw·cw + mc·cc)·ΔT · J</div><div class="formula">J = V·I·t / [(mw·cw + mc·cc)·ΔT]</div><p>The accepted value is J ≈ 4.18 J/cal.</p>','Connect the circuit, weigh the calorimeter mc and the water mw, note Ti, keep I = 1 A and set V with the rheostat, and start the stopwatch with the current. Record the time for a rise of about 5°, then work out J.']};
+/* ---- 13. قنينة الكثافة والتمدد الظاهري ---- */
+var DN_M0=35.0,DN_V=50.0,DN_T1=25,DN_T2=90,DN_RHO=.98,DN_GA=.00038;
+function dnM1(){return DN_M0+DN_V*DN_RHO}
+function dnM2(){return dnM1()*(1-DN_GA*(DN_T2-DN_T1))}
+EXPS.push({id:'density',name:['قنينة الكثافة','Density Bottle'],ratio:1.25,
+ ctl:[],
+ btns:[[['وزن القنينة فاضية','Weigh empty'],'m'],[['املأ ووزن','Fill and weigh'],'fill'],[['سخّن','Heat to θ2'],'heat'],[['جفّف ووزن','Dry and weigh'],'dry'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.m0===undefined){s.m0=null;s.m1=null;s.m2=null;s.th=DN_T1;s.phase='idle';s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.m0=null;s.m1=null;s.m2=null;s.th=DN_T1;s.phase='idle';s.hint='';return}
+  if(a==='m'){s.m0=DN_M0;s.phase='weighed';s.hint=tr('القنينة فاضية وجافة. املأها بالسائل وسدها بمحبس شعري.','Empty dry bottle weighed. Fill it and close with the capillary stopper.');return}
+  if(a==='fill'){if(s.m0==null){s.hint=tr('وزن القنينة فاضية الأول.','Weigh the empty bottle first.');return}
+   s.m1=dnM1();s.th=DN_T1;s.phase='filled';s.hint=tr('خدها من الحمام الحراري وجففها من بره ووزنها.','Take it from the bath, dry it outside and weigh it.');return}
+  if(a==='heat'){if(s.m1==null){s.hint=tr('املأ القنينة ووزنها الأول.','Fill and weigh the bottle first.');return}
+   s.th=DN_T2;s.phase='heated';s.hint=tr('السائل الزيادة خرج من المحبس الشعري. جفف ووزن.','The excess escaped through the capillary. Dry it and weigh.');return}
+  if(a==='dry'){if(s.phase!=='heated'){s.hint=tr('سخّن القنينة لـ θ2 الأول.','Heat the bottle to θ2 first.');return}
+   s.m2=dnM2();s.phase='done';s.hint='';return}
+ },
+ step:function(s,p,dt){},
+ reads:function(s,p){
+  var ga=(s.m2!=null&&s.m1)?(s.m1-s.m2)/(s.m1*(DN_T2-DN_T1)):null;
+  var rho=(s.m1!=null)?(s.m1-DN_M0)/DN_V:null;
+  return [[tr('كتلة القنينة m','Bottle mass m'),s.m0==null?'...':f(s.m0,2),'g'],
+   [tr('الحرارة θ1','Temperature θ1'),f(DN_T1,0),'°C'],
+   [tr('الكتلة m1','Mass m1'),s.m1==null?'...':f(s.m1,2),'g'],
+   [tr('الحرارة θ2','Temperature θ2'),s.phase==='heated'||s.phase==='done'?f(DN_T2,0):'...','°C'],
+   [tr('الكتلة m2','Mass m2'),s.m2==null?'...':f(s.m2,2),'g'],
+   [tr('الكثافة d','Density d'),rho==null?'...':f(rho,3),tr('جم/سم³','g/cm³')],
+   [tr('التمدد الظاهري γa','Apparent expansion γa'),ga==null?'...':f(ga,6),tr('لكل °','per °C')]]},
+ touch:{down:function(s,p,x,y){},move:function(s,p,x,y){},up:function(s,p,x,y){},cancel:function(s,p){}},
+ draw:function(c,W,H,s,p){
+  grid(c,W,H);
+  var panY=H*.34,panX=W*.30,panW=W*.30;
+  c.strokeStyle='rgba(255,255,255,.45)';c.lineWidth=2.5;
+  c.beginPath();c.moveTo(panX-panW/2,panY);c.lineTo(panX+panW/2,panY);c.stroke();
+  c.beginPath();c.moveTo(panX,panY);c.lineTo(panX,panY+40);c.stroke();
+  c.beginPath();c.moveTo(panX-24,panY+40);c.lineTo(panX+24,panY+40);c.stroke();
+  var bt=panY-6,bh=H*.16,bw=W*.10;
+  c.fillStyle=s.m1!=null?'rgba(63,179,164,.30)':'rgba(255,255,255,.06)';
+  c.fillRect(panX-bw/2,bt-bh,bw,bh);
+  c.strokeStyle='#cfe0dd';c.lineWidth=2;c.strokeRect(panX-bw/2,bt-bh,bw,bh);
+  c.fillStyle='#ffd166';c.fillRect(panX-3,bt-bh-14,6,14);
+  c.strokeStyle='#ffd166';c.lineWidth=2;c.beginPath();c.moveTo(panX,bt-bh-14);c.lineTo(panX+14,bt-bh-24);c.stroke();
+  txt(c,tr('القنينة','bottle'),panX,panY+60,MUT,9);
+  txt(c,s.m0==null?'--':f(s.m0,2)+' g',panX+W*.22,panY-4,GOLD2,12);
+  var bx=W*.60,by=H*.10,bw2=W*.32,bh2=H*.22;
+  c.fillStyle='rgba(63,179,164,.16)';c.fillRect(bx,by+bh2*.25,bw2,bh2*.75);
+  c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=2;c.strokeRect(bx,by,bw2,bh2);
+  var lvl=by+bh2*.25+bh2*.75*(1-(s.th-DN_T1)/(DN_T2-DN_T1));
+  c.fillStyle='rgba(255,138,122,.35)';c.fillRect(bx+3,lvl,bw2-6,by+bh2-lvl-3);
+  txt(c,tr('حمام مائي','water bath'),bx+bw2/2,by+bh2+18,MUT,9);
+  txt(c,'θ = '+f(s.th,0)+'°',bx+bw2/2,by-8,GOLD2,11);
+  var tx=W*.06,tw=W*.88,ty=H*.50,rh=17;
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty,tw,rh*4);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty,tw,rh*4);
+  var c1=tx+tw*.30,c2=tx+tw*.78;
+  txt(c,tr('القياس','reading'),c1,ty+12,GOLD2,9);txt(c,tr('القيمة','value'),c2,ty+12,GOLD2,9);
+  var rows=[[tr('m (فاضية)','m (empty)'),s.m0==null?'--':f(s.m0,2)+' g'],
+   [tr('m1 عند θ1','m1 at θ1'),s.m1==null?'--':f(s.m1,2)+' g'],
+   [tr('m2 عند θ2','m2 at θ2'),s.m2==null?'--':f(s.m2,2)+' g']];
+  for(var j=0;j<3;j++){var yy=ty+rh*(j+1.85);txt(c,rows[j][0],c1,yy,INK,9);txt(c,rows[j][1],c2,yy,MINT,9.5)}
+  if(s.hint)txt(c,s.hint,W/2,H-32,'#ff9d8a',tr(9.2,8.8));
+  txt(c,'γa = (m1 − m2) / m1(θ2 − θ1)',W/2,H-12,GOLD2,10.5);
+ },
+ });
+EXPL.density={ar:['<p>لو ملينا قنينة بسائل وسخّناها، السائل بيتمدد أكتر من الزجاج فبيزيد حجمه ويطلع جزء من المحبس الشعري، فالكتلة بتقل:</p><div class="formula">γa = (m1 − m2) / m1(θ2 − θ1)</div><div class="formula">γR = γv + γa</div><p>والكثافة عند θ1: d = (m1 − m) / V.</p>','وزن القنينة الفاضية الجافة (m)، املأها بالسائل وسدها بالمحبس الشعري، حطها في حمام مائي عند θ1، جففها من بره ووزنها (m1). رجّعها للحمام وسخّن لـ θ2 وخلي الزيادة تطلع، جفف ووزن (m2). احسب γa وبعدين γR.'],en:['<p>If a bottle full of liquid is heated, the liquid expands more than the glass, so the excess escapes through the capillary and the mass drops:</p><div class="formula">γa = (m1 − m2) / m1(θ2 − θ1)</div><div class="formula">γR = γv + γa</div><p>Density at θ1: d = (m1 − m) / V.</p>','Weigh the empty dry bottle (m), fill it and close the capillary stopper, bring it to θ1 in a water bath, dry it outside and weigh (m1). Return it to the bath, heat to θ2 and let the excess escape, dry and weigh (m2). Work out γa and then γR.']};
+/* ---- 14. درجة انصهار الشمع ---- */
+var FZ_TM=54,FZ_TR=25,FZ_T0=78,fzG=null;
+EXPS.push({id:'freezing',name:['درجة انصهار الشمع','Freezing Point of Wax'],ratio:1.25,
+ ctl:[],
+ btns:[[['سخّن لحد الذوبان','Melt the wax'],'melt'],[['سجّل نقطة','Record point'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.th===undefined){s.th=FZ_TR;s.t=0;s.rows=[];s.on=false;s.plateau=false;s.hold=0;s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.th=FZ_TR;s.t=0;s.rows=[];s.on=false;s.plateau=false;s.hold=0;s.hint='';return}
+  if(a==='melt'){s.th=FZ_T0;s.t=0;s.rows=[];s.on=true;s.plateau=false;s.hold=0;s.hint=tr('التبريد بدأ، سجّل كل دقيقة.','Cooling started, record every minute.');return}
+  if(a==='rec'){if(!s.on){s.hint=tr('سخّن الشمع الأول.','Melt the wax first.');return}
+   var last=s.rows[s.rows.length-1];
+   if(last&&Math.abs(last.t-s.t)<20){s.hint=tr('استنى دقيقة بين القياسين.','Wait a minute between readings.');return}
+   s.rows.push({t:s.t,th:s.th});s.hint='';return}
+ },
+ step:function(s,p,dt){
+  if(!s.on)return;var dm=dt;
+  s.t+=dt*60;
+  if(s.th>FZ_TM+.05){s.th=Math.max(FZ_TM,s.th-1.7*dm)}
+  else if(!s.plateau){s.plateau=true;s.hold=0}
+  if(s.plateau){s.hold+=dm;
+   if(s.hold>4.5){s.th=Math.max(FZ_TR+15,s.th-1.2*dm)}
+   if(s.th<=40.5){s.th=40.5;s.on=false}}
+ },
+ reads:function(s,p){
+  var pl=s.rows.filter(function(r){return Math.abs(r.th-FZ_TM)<.6});
+  var fp=pl.length?pl.reduce(function(a,b){return a+b.th},0)/pl.length:null;
+  return [[tr('الزمن t','Time t'),f(s.t/60,1)+' '+tr('د','min'),''],
+   [tr('الحرارة θ','Temperature θ'),f(s.th,1),'°C'],
+   [tr('عدد القياسات','Readings'),String(s.rows.length),''],
+   [tr('الحرارة شبه الثابتة','Plateau mean'),fp==null?'...':f(fp,1),'°C'],
+   [tr('درجة الانصهار','Freezing point'),fp==null?'...':f(fp,1),'°C']]},
+ touch:{down:function(s,p,x,y){},move:function(s,p,x,y){},up:function(s,p,x,y){},cancel:function(s,p){}},
+ draw:function(c,W,H,s,p){
+  grid(c,W,H);
+  var gx=W*.14,gy=H*.10,gw=W*.72,gh=H*.44;
+  var tmax=24,thmin=30,thmax=85;
+  function X(t){return gx+gw*(t/tmax)}function Y(th){return gy+gh*(1-(th-thmin)/(thmax-thmin))}
+  c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1.5;
+  c.beginPath();c.moveTo(gx,gy);c.lineTo(gx,gy+gh);c.lineTo(gx+gw,gy+gh);c.stroke();
+  for(var i=0;i<=5;i++){var yv=gy+gh*i/5;c.beginPath();c.moveTo(gx-4,yv);c.lineTo(gx,yv);c.stroke();
+   txt(c,f(thmax-(thmax-thmin)*i/5,0),gx-9,yv+3.5,MUT,8,'right')}
+  for(var j=0;j<=6;j++){var xv=gx+gw*j/6;c.beginPath();c.moveTo(xv,gy+gh);c.lineTo(xv,gy+gh+4);c.stroke();
+   txt(c,f(tmax*j/6,0),xv,gy+gh+15,MUT,8)}
+  txt(c,tr('الزمن (دقيقة)','time (min)'),gx+gw/2,gy+gh+28,MUT,9);
+  txt(c,'θ °C',gx-2,gy-8,MUT,9);
+  c.setLineDash([4,4]);c.strokeStyle='rgba(255,209,102,.5)';
+  c.beginPath();c.moveTo(gx,Y(FZ_TM));c.lineTo(gx+gw,Y(FZ_TM));c.stroke();c.setLineDash([]);
+  txt(c,tr('منطقة الثبات','plateau'),gx+gw*.06,Y(FZ_TM)-6,GOLD2,8.5,'left');
+  if(s.rows.length>1){c.strokeStyle=MINT;c.lineWidth=2;c.beginPath();
+   for(var m=0;m<s.rows.length;m++){var q=s.rows[m];var px=X(Math.min(q.t/60,tmax)),py=Y(q.th);m?c.lineTo(px,py):c.moveTo(px,py)}c.stroke()}
+  for(var m2=0;m2<s.rows.length;m2++){var q2=s.rows[m2];c.fillStyle=GOLD2;c.beginPath();c.arc(X(Math.min(q2.t/60,tmax)),Y(q2.th),3.5,0,7);c.fill()}
+  if(s.on){c.fillStyle='#ff8a7a';c.beginPath();c.arc(X(Math.min(s.t/60,tmax)),Y(s.th),5,0,7);c.fill()}
+  var tx=W*.06,tw=W*.88,ty=H*.66,rh=15;
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty,tw,rh*4);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty,tw,rh*4);
+  var cx=[tx+tw*.22,tx+tw*.58,tx+tw*.85];
+  txt(c,tr('الزمن','time'),cx[0],ty+11,GOLD2,9);txt(c,'θ',cx[1],ty+11,GOLD2,9);txt(c,tr('الحالة','state'),cx[2],ty+11,GOLD2,9);
+  for(var k2=1;k2<=3;k2++){var rr=s.rows[s.rows.length-k2];if(!rr)break;var yy=ty+rh*(k2+1);
+   txt(c,f(rr.t/60,1),cx[0],yy,INK,9.5);txt(c,f(rr.th,1),cx[1],yy,INK,9.5);
+   txt(c,Math.abs(rr.th-FZ_TM)<.6?tr('ثبات','plateau'):tr('تبريد','cooling'),cx[2],yy,MUT,8.5)}
+  if(s.hint)txt(c,s.hint,W/2,H-32,'#ff9d8a',tr(9.2,8.8));
+  txt(c,tr('درجة الانصهار = متوسط الجزء الثابت','freezing point = mean of the flat part'),W/2,H-12,GOLD2,10);
+ },
+ });
+EXPL.freezing={ar:['<p>لما الشمع يبرد، حرارته تقل لحد ما يوصل لدرجة الانصهار، وبعدين تفضل ثابتة فترة (الحرارة الكامنة بتطلع) لحد ما يتجمد كله، وبعدها ترجع تقل تاني.</p><p>درجة الانصهار هي متوسط الجزء الثابت من المنحنى.</p>','سخّن أنبوبة الشمع في حمام مائي لحد ما يدوب خالص، شيلها وثبتها في حامل بعيد عن الهوا، وسجّل الحرارة كل دقيقة لحد 40°. ارسم θ مع الزمن وحدد الجزء الثابت.'],en:['<p>As the wax cools its temperature falls until it reaches the freezing point, then stays flat for a while (latent heat is released) until it has all solidified, and then falls again.</p><p>The freezing point is the mean of the flat part of the curve.</p>','Heat the wax tube in a water bath until fully melted, remove it, fix it on a stand away from draughts, and record the temperature every minute down to 40°. Plot θ against time and pick out the flat part.']};
+/* ---- 15. معامل اللزوجة بقانون ستوكس ---- */
+var ST_L=20,ST_RHO=7.8,ST_SIG=1.26,ST_ETA=8.3,stG=null;
+function stV(r){return 2*r*r*(ST_RHO-ST_SIG)*980/(9*ST_ETA)}
+EXPS.push({id:'stokes',name:['لزوجة سائل بقانون ستوكس','Viscosity by Stokes\' Law'],ratio:1.25,
+ ctl:[{id:'r',label:['نصف قطر الكرة (سم)','Sphere radius (cm)'],type:'select',opts:[['0.10','0.1'],['0.15','0.15'],['0.20','0.2'],['0.25','0.25'],['0.30','0.3']],val:0.15}],
+ btns:[[['أفلت الكرة','Release the sphere'],'rel'],[['سجّل','Record'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.y===undefined){s.y=0;s.t=0;s.rows=[];s.run=false;s.done=false;s.tm=null;s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.y=0;s.t=0;s.rows=[];s.run=false;s.done=false;s.tm=null;s.t0=null;s.hint='';return}
+  if(a==='rel'){s.y=0;s.t=0;s.run=true;s.done=false;s.tm=null;s.t0=null;s.hint=tr('عدّت علامة البداية، الساعة شغالة.','Past the upper mark, the clock is running.');return}
+  if(a==='rec'){
+   if(!s.done){s.hint=tr('استنى الكرة تعدّي العلامتين.','Wait until the sphere passes both marks.');return}
+   var r=p.r,v=ST_L/s.tm;
+   if(s.rows.some(function(q){return Math.abs(q.r-r)<1e-6})){s.hint=tr('سجلت الكرة دي خلاص، جرّب قطر تاني.','This sphere is already recorded, try another radius.');return}
+   s.rows.push({r:r,r2:r*r,t:s.tm,v:v});s.hint='';s.done=false;s.y=0;s.t=0;return}
+ },
+ step:function(s,p,dt){
+  if(!s.run)return;
+  var SP=4,v=stV(p.r);
+  var dts=dt*SP;
+  s.t+=dts;s.y+=v*dts*0.044;
+  if(s.t0==null&&s.y>=0.06)s.t0=s.t;
+  if(s.y>=0.94){s.run=false;s.done=true;s.tm=ST_L/v;s.y=0.94}
+ },
+ reads:function(s,p){
+  var r=p.r,r2=r*r,v=stV(r);
+  var n=s.rows.length,slope=null,eta=null;
+  if(n>=2){var sx=0,sy=0,sxx=0,sxy=0;s.rows.forEach(function(q){sx+=q.r2;sy+=q.v;sxx+=q.r2*q.r2;sxy+=q.r2*q.v});
+   slope=(n*sxy-sx*sy)/(n*sxx-sx*sx);if(slope>0)eta=2*(ST_RHO-ST_SIG)*980/(9*slope)}
+  return [[tr('نصف القطر r','Radius r'),f(r,2),'cm'],
+   [tr('مربع نصف القطر r²','r²'),f(r2,4),'cm²'],
+   [tr('الزمن t','Time t'),s.tm==null?'...':f(s.tm,2),'s'],
+   [tr('السرعة الحدية v','Terminal velocity v'),s.tm==null?'...':f(ST_L/s.tm,3),'cm/s'],
+   [tr('عدد القياسات','Readings'),String(n),''],
+   [tr('الميل','Slope'),slope==null?'...':f(slope,4),''],
+   [tr('اللزوجة η','Viscosity η'),eta==null?'...':f(eta,2),tr('بواز','poise')]]},
+ touch:{down:function(s,p,x,y){var g=stG;if(!g||s.run)return;if(Math.abs(x-g.tx)<40&&y>g.ty0-40&&y<g.ty1+40){s.drag={sy:y,y0:s.y}}},
+  move:function(s,p,x,y){var g=stG;if(!s.drag||!g)return;s.y=Math.max(0,Math.min(.3,s.drag.y0+(y-s.drag.sy)/(g.ty1-g.ty0)))},
+  up:function(s,p,x,y){s.drag=null},cancel:function(s,p){s.drag=null}},
+ draw:function(c,W,H,s,p){
+  grid(c,W,H);
+  var tx=W*.30,ty0=H*.08,ty1=H*.52,tw=W*.16;
+  stG={tx:tx,ty0:ty0,ty1:ty1};
+  c.fillStyle='rgba(63,179,164,.16)';c.fillRect(tx-tw/2,ty0,tw,ty1-ty0);
+  c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2;c.strokeRect(tx-tw/2,ty0,tw,ty1-ty0);
+  c.strokeStyle='#ffd166';c.lineWidth=1.5;
+  c.beginPath();c.moveTo(tx-tw/2-6,ty0+18);c.lineTo(tx+tw/2+6,ty0+18);c.stroke();
+  c.beginPath();c.moveTo(tx-tw/2-6,ty1-10);c.lineTo(tx+tw/2+6,ty1-10);c.stroke();
+  txt(c,tr('علامة أعلى','upper mark'),tx+tw/2+10,ty0+21,MUT,8,'left');
+  txt(c,tr('علامة أسفل','lower mark'),tx+tw/2+10,ty1-7,MUT,8,'left');
+  var py=ty0+18+(ty1-10-ty0-18)*s.y,rr=6+p.r*30;
+  c.fillStyle='#dfe7e4';c.beginPath();c.arc(tx,py,rr,0,7);c.fill();
+  txt(c,'L = 20 cm',tx-tw/2-4,(ty0+ty1)/2,MUT,9,'right');
+  txt(c,'t = '+(s.tm==null?f(s.t,2):f(s.tm,2))+' s',tx,ty1+24,GOLD2,11);
+  var rx=W*.62,ry=H*.14,rw=W*.32,rh=H*.34;
+  c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1.5;c.beginPath();c.moveTo(rx,ry);c.lineTo(rx,ry+rh);c.lineTo(rx+rw,ry+rh);c.stroke();
+  var rmax=.09,vmax=8;
+  for(var i=0;i<s.rows.length;i++){var q=s.rows[i];c.fillStyle=GOLD2;c.beginPath();c.arc(rx+rw*(q.r2/rmax),ry+rh*(1-q.v/vmax),4,0,7);c.fill()}
+  var cv=stV(p.r);c.fillStyle='#ff8a7a';c.beginPath();c.arc(rx+rw*(p.r*p.r/rmax),ry+rh*(1-Math.min(cv,vmax)/vmax),5,0,7);c.fill();
+  txt(c,'v (cm/s)',rx-2,ry-6,MUT,8.5,'right');txt(c,'r² (cm²)',rx+rw/2,ry+rh+15,MUT,8.5);
+  txt(c,'ρ = 7.8   σ = 1.26   η = 8.3 poise',W/2,H*.60,INK,9.5);
+  if(s.hint)txt(c,s.hint,W/2,H-32,'#ff9d8a',tr(9.2,8.8));
+  txt(c,'η = 2(ρ − σ)g / 9 × slope',W/2,H-12,GOLD2,10.5);
+ },
+ });
+EXPL.stokes={ar:['<p>الكرة اللي بتقع في سائل لزج بتوصل لسرعة حدية ثابتة لما وزنها يبقى مساوي لقوة الطفو + مقاومة اللزوجة:</p><div class="formula">v = 2 r² (ρ − σ) g / 9η</div><p>فلو رسمنا v مع r² بنطلع خط مستقيم ميله 2(ρ−σ)g/9η، ومنه نحسب η.</p>','املأ الأنبوبة بالسائل، اختار خمس كور من نفس المادة وبأقطار مختلفة، وقس نصف قطر كل واحدة بالميكرومتر. علّم علامتين المسافة بينهم L = 20 سم (العلامة العليا تحت السطح بمسافة كفاية). أفلت الكرة من غير دفع، وشغّل الساعة لما تعدي العلامة العليا وأوقفها عند السفلى، وخد المتوسط من 5 محاولات، وبعدين ارسم v مع r².'],en:['<p>A sphere falling in a viscous liquid reaches a steady terminal velocity when its weight is balanced by buoyancy plus viscous drag:</p><div class="formula">v = 2 r² (ρ − σ) g / 9η</div><p>So a plot of v against r² is a straight line with slope 2(ρ−σ)g/9η, which gives η.</p>','Fill the tube with the liquid, pick five spheres of the same material with different diameters and measure each radius with the micrometer. Mark two positions L = 20 cm apart (the upper one well below the surface). Release the sphere without a push, start the stopwatch as its centre passes the upper mark and stop at the lower, take the mean of five runs, then plot v against r².']};
+/* ---- 16. التوصيل الحراري بطريقة سيرل ---- */
+var SE_D=10,SE_R=1.25,SE_T=[98,84,26,32],SE_M=63.3,SE_TT=60;
+function seA(){return Math.PI*SE_R*SE_R}
+EXPS.push({id:'searle',name:['التوصيل الحراري بطريقة سيرل','Thermal Conductivity by Searle\'s Method'],ratio:1.25,
+ ctl:[],
+ btns:[[['بخار + ماء تبريد','Steam and cooling water'],'heat'],[['سجّل القراءات','Record readings'],'rec'],[['جمّع الماء','Collect water'],'coll'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.th1===undefined){s.th1=25;s.th2=25;s.th3=25;s.th4=25;s.steady=false;s.m=null;s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.th1=25;s.th2=25;s.th3=25;s.th4=25;s.steady=false;s.m=null;s.hint='';return}
+  if(a==='heat'){s.on=true;s.hint=tr('استنى لحد ما القراءات تثبت.','Wait until the readings settle.');return}
+  if(a==='rec'){if(!s.steady){s.hint=tr('لسه مش في الحالة المستقرة.','Not at steady state yet.');return}
+   s.hint=tr('القراءات مسجلة، جمّع ماء التبريد.','Readings recorded, collect the cooling water.');return}
+  if(a==='coll'){if(!s.steady){s.hint=tr('سجّل القراءات الأول.','Record the readings first.');return}
+   s.m=SE_M;s.hint='';return}
+ },
+ step:function(s,p,dt){
+  if(!s.on)return;
+  var sp=6;
+  for(var i=0;i<4;i++){var tgt=SE_T[i];var k='th'+(i+1);
+   s[k]=s[k]+(tgt-s[k])*Math.min(1,dt*sp*.5)}
+  if(Math.abs(s.th1-SE_T[0])<.3&&Math.abs(s.th4-SE_T[3])<.3)s.steady=true;
+ },
+ reads:function(s,p){
+  var K=(s.m!=null)?(s.m*1*(s.th4-s.th3)*SE_D)/(seA()*(s.th1-s.th2)*SE_TT):null;
+  return [[tr('θ1 (البخار)','θ1 (steam)'),f(s.th1,1),'°C'],
+   [tr('θ2','θ2'),f(s.th2,1),'°C'],
+   [tr('θ3 (ماء داخل)','θ3 (water in)'),f(s.th3,1),'°C'],
+   [tr('θ4 (ماء خارج)','θ4 (water out)'),f(s.th4,1),'°C'],
+   [tr('كتلة الماء m','Water mass m'),s.m==null?'...':f(s.m,1),'g'],
+   [tr('المسافة d','Distance d'),f(SE_D,0),'cm'],
+   [tr('المساحة A','Area A'),f(seA(),2),'cm²'],
+   [tr('التوصيل الحراري K','Conductivity K'),K==null?'...':f(K,3),tr('كالوري/سم.ث.°','cal/cm·s·°C')]]},
+ touch:{down:function(s,p,x,y){},move:function(s,p,x,y){},up:function(s,p,x,y){},cancel:function(s,p){}},
+ draw:function(c,W,H,s,p){
+  grid(c,W,H);
+  var rx0=W*.10,rx1=W*.68,ry=H*.20,rh=H*.07;
+  var grd=c.createLinearGradient(rx0,0,rx1,0);
+  grd.addColorStop(0,'rgba(255,120,80,.65)');grd.addColorStop(.5,'rgba(214,150,90,.55)');grd.addColorStop(1,'rgba(120,180,200,.45)');
+  c.fillStyle=grd;c.fillRect(rx0,ry,rx1-rx0,rh);
+  c.strokeStyle='rgba(255,255,255,.5)';c.lineWidth=2;c.strokeRect(rx0,ry,rx1-rx0,rh);
+  txt(c,tr('بخار','steam'),rx0-4,ry+rh/2+3,GOLD2,9,'right');
+  var ths=[s.th1,s.th2,s.th3,s.th4],xs=[.18,.42,.72,.92];
+  for(var i=0;i<4;i++){var tx=rx0+(rx1-rx0)*xs[i];
+   c.strokeStyle='#dfe7e4';c.lineWidth=2;c.beginPath();c.moveTo(tx,ry);c.lineTo(tx,ry-38);c.stroke();
+   c.fillStyle='#ff8a7a';c.beginPath();c.arc(tx,ry-44,7,0,7);c.fill();
+   var fh=26*Math.min(1,(ths[i]-20)/80);
+   c.fillStyle='rgba(255,138,122,.75)';c.fillRect(tx-2.5,ry-18,5,fh*.55);
+   txt(c,f(ths[i],1)+'°',tx,ry-58,GOLD2,9.5);txt(c,'θ'+(i+1),tx,ry+rh+14,MUT,9)}
+  var wx=rx1+8,wb=H*.52;
+  c.strokeStyle='#8fd3c8';c.lineWidth=2.5;c.beginPath();
+  for(var j=0;j<4;j++){c.moveTo(wx,ry+rh/2-j*0);c.lineTo(wx+10,ry+rh/2+j*9)}
+  c.stroke();
+  c.fillStyle='rgba(63,179,164,.22)';c.fillRect(W*.62,H*.30,W*.28,H*.14);
+  c.strokeStyle='rgba(255,255,255,.45)';c.lineWidth=2;c.strokeRect(W*.62,H*.30,W*.28,H*.14);
+  var lv=H*.30+H*.14*(s.m==null?.12:Math.min(.9,.12+s.m/SE_M*.75));
+  c.fillStyle='rgba(63,179,164,.5)';c.fillRect(W*.62+3,lv,W*.28-6,H*.30+H*.14-lv-3);
+  txt(c,tr('ماء التبريد','cooling water'),W*.76,H*.30-8,MUT,9);
+  if(s.m!=null)txt(c,'m = '+f(s.m,1)+' g',W*.76,H*.30+H*.14+16,GOLD2,10);
+  txt(c,tr('d = 10 cm   r = 1.25 cm','d = 10 cm   r = 1.25 cm'),W/2,H*.62,INK,9.5);
+  if(s.hint)txt(c,s.hint,W/2,H-32,'#ff9d8a',tr(9.2,8.8));
+  txt(c,'K = m·sw·(θ4 − θ3)·d / A(θ1 − θ2)t',W/2,H-12,GOLD2,10);
+ },
+ });
+EXPL.searle={ar:['<p>الحرارة بتنتقل على طول ساق النحاس من الطرف الساخن للبارد بمعدل ثابت في الحالة المستقرة:</p><div class="formula">Q/t = K·A·(θ1 − θ2)/d</div><p>وفي نفس الوقت الماء بياخد: Q = m·sw·(θ4 − θ3)</p><div class="formula">K = m·sw·(θ4 − θ3)·d / A(θ1 − θ2)·t</div>','حط الترمومترات الأربعة في أماكنها، قس d وr واحسب A = πr². سخّن الطرف بالبخار وسيّر ماء تبريد بطيء في الملف، واستنى لحد ما القراءات تثبت وسجّل θ1..θ4. جمّع ماء خارج من الملف لفترة t = 60 ثانية ووزنه (m)، وبعدين احسب K.'],en:['<p>Heat travels along the copper rod from the hot end to the cold end at a steady rate once steady state is reached:</p><div class="formula">Q/t = K·A·(θ1 − θ2)/d</div><p>At the same time the water carries away: Q = m·sw·(θ4 − θ3)</p><div class="formula">K = m·sw·(θ4 − θ3)·d / A(θ1 − θ2)·t</div>','Place the four thermometers, measure d and r and find A = πr². Heat one end with steam and run a slow flow of cooling water through the coil, wait for steady state and record θ1..θ4. Collect the outflow for t = 60 s and weigh it (m), then work out K.']};
+/* ---- 17. معامل يونج بطريقة الانحناء ---- */
+var YO_L=40,YO_R=.35,YO_Y=2.0e12,YO_G=980,yoG=null;
+function yoD(m){return m*YO_G*YO_L*YO_L*YO_L/(4*YO_Y*Math.pow(YO_R,4))}
+EXPS.push({id:'young',name:['معامل يونج للانحناء','Young Modulus by Bending'],ratio:1.25,
+ ctl:[],
+ btns:[[['أضف 100 جم','Add 100 g'],'add'],[['سجّل القراءة','Record reading'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.m===undefined){s.m=0;s.rows=[];s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.m=0;s.rows=[];s.hint='';return}
+  if(a==='add'){if(s.m>=500){s.hint=tr('وصلت لأقصى وزن، سجّل وسيبه.','That is the maximum load, record and stop.');return}
+   s.m+=100;s.hint='';return}
+  if(a==='rec'){var y=yoD(s.m);
+   if(s.rows.some(function(q){return q.m===s.m})){s.hint=tr('الوزن ده مسجل خلاص.','That load is already recorded.');return}
+   s.rows.push({m:s.m,y:y});s.hint='';return}
+ },
+ step:function(s,p,dt){},
+ reads:function(s,p){
+  var n=s.rows.length,Y=null;
+  if(n>=2){var sx=0,sy=0,sxx=0,sxy=0;
+   s.rows.forEach(function(q){var xx=q.m;var yy=q.y;sx+=xx;sy+=yy;sxx+=xx*xx;sxy+=xx*yy});
+   var sl=(n*sxy-sx*sy)/(n*sxx-sx*sx);
+   if(sl>0)Y=YO_G*YO_L*YO_L*YO_L/(4*Math.pow(YO_R,4)*sl)}
+  return [[tr('الوزن m','Load m'),f(s.m,0),'g'],
+   [tr('الانخفاض y0','Depression y0'),f(yoD(s.m)*10,2),'mm'],
+   [tr('طول الساق l','Rod length l'),f(YO_L,0),'cm'],
+   [tr('نصف القطر r','Radius r'),f(YO_R,2),'cm'],
+   [tr('عدد القياسات','Readings'),String(n),''],
+   [tr('معامل يونج Y','Young modulus Y'),Y==null?'...':(Y/1e12).toFixed(2)+'e12',tr('داين/سم²','dyn/cm²')]]},
+ touch:{down:function(s,p,x,y){},move:function(s,p,x,y){},up:function(s,p,x,y){},cancel:function(s,p){}},
+ draw:function(c,W,H,s,p){
+  grid(c,W,H);
+  var lx=W*.12,rx=W*.86,ry=H*.26,rr=7;
+  var d=yoD(s.m)/(YO_G*YO_L*YO_L*YO_L/(4*YO_Y*Math.pow(YO_R,4)))*1;
+  var dep=Math.min(H*.20,yoD(s.m)*14);
+  c.strokeStyle='#cfe0dd';c.lineWidth=5;c.beginPath();
+  c.moveTo(lx,ry);c.quadraticCurveTo((lx+rx)/2,ry+dep*2,rx,ry);c.stroke();
+  c.fillStyle='#ffd166';c.beginPath();c.moveTo(lx,ry);c.lineTo(lx-8,ry+16);c.lineTo(lx+8,ry+16);c.closePath();c.fill();
+  c.beginPath();c.moveTo(rx,ry);c.lineTo(rx-8,ry+16);c.lineTo(rx+8,ry+16);c.closePath();c.fill();
+  var mx=(lx+rx)/2,my=ry+dep;
+  c.strokeStyle='#ffd166';c.lineWidth=2;c.beginPath();c.moveTo(mx,my);c.lineTo(mx,my+30);c.stroke();
+  c.fillStyle='#7b8590';c.fillRect(mx-16,my+30,32,22);
+  txt(c,f(s.m,0)+' g',mx,my+66,GOLD2,10.5);
+  var sx=W*.90;
+  c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1.5;c.beginPath();c.moveTo(sx,ry-10);c.lineTo(sx,ry+dep+10);c.stroke();
+  txt(c,tr('مقياس','scale'),sx+4,ry-14,MUT,8.5,'left');
+  txt(c,f(yoD(s.m)*10,2)+' mm',sx-6,ry+dep+24,MINT,9.5,'right');
+  var gx=W*.10,gy=H*.56,gw=W*.34,gh=H*.16;
+  c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1.5;c.beginPath();c.moveTo(gx,gy);c.lineTo(gx,gy+gh);c.lineTo(gx+gw,gy+gh);c.stroke();
+  var mmax=520,ymax=2.8;
+  for(var i=0;i<s.rows.length;i++){var q=s.rows[i];c.fillStyle=GOLD2;c.beginPath();c.arc(gx+gw*(q.m/mmax),gy+gh*(1-(q.y*10)/ymax),4,0,7);c.fill()}
+  c.fillStyle='#ff8a7a';c.beginPath();c.arc(gx+gw*(s.m/mmax),gy+gh*(1-Math.min(yoD(s.m)*10,ymax)/ymax),5,0,7);c.fill();
+  txt(c,'y0 (mm)',gx-2,gy-6,MUT,8.5,'right');txt(c,'m (g)',gx+gw/2,gy+gh+15,MUT,8.5);
+  var tx=W*.50,ty=H*.50,tw=W*.46,rh=16;
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty,tw,rh*4);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty,tw,rh*4);
+  txt(c,'m (g)',tx+tw*.25,ty+12,GOLD2,9);txt(c,'y0 (mm)',tx+tw*.75,ty+12,GOLD2,9);
+  for(var j=1;j<=3;j++){var rr2=s.rows[s.rows.length-j];if(!rr2)break;var yy=ty+rh*(j+1);
+   txt(c,f(rr2.m,0),tx+tw*.25,yy,INK,9.5);txt(c,f(rr2.y*10,2),tx+tw*.75,yy,INK,9.5)}
+  if(s.hint)txt(c,s.hint,W/2,H-32,'#ff9d8a',tr(9.2,8.8));
+  txt(c,'Y = m g l³ / 4 y0 r⁴',W/2,H-12,GOLD2,10.5);
+ },
+ });
+EXPL.young={ar:['<p>لو حمّلنا ساق أفقية على حاملين بوزن في النص، الساق بتنحني لتحت بمقدار y0 بيعتمد على الوزن وأبعاد الساق ومعامل يونج:</p><div class="formula">y0 = m g l³ / 4 Y r⁴</div><p>فرسم y0 مع m بيدي خط مستقيم ميله g l³/4 Y r⁴، ومنه نحسب Y.</p>','قس نصف قطر الساق r بالميكرومتر في أكتر من نقطة وخد المتوسط، وقس المسافة l بين حاملي السكينة. حط الساق أفقياً وعلّق الثقل في نصها بالظبط، صفّر المقياس عند m = 0، وبعدين زوّد الأوزان 100 جم كل مرة وسجّل الانخفاض y0. ارسم y0 مع m واحسب Y.'],en:['<p>A horizontal rod on two supports with a load at its midpoint bends by y0, which depends on the load, the rod dimensions and Young\'s modulus:</p><div class="formula">y0 = m g l³ / 4 Y r⁴</div><p>Plotting y0 against m gives a straight line of slope g l³/4 Y r⁴, which yields Y.</p>','Measure the rod radius r with the micrometer at several points and take the mean, and the distance l between the knife edges. Lay the rod horizontally and hang the weight hanger at its exact midpoint, zero the scale at m = 0, then add weights in 100 g steps and record the depression y0. Plot y0 against m and work out Y.']};
+/* ---- 18. معامل الصلابة (الالتواء) ---- */
+var RI_M1=200,RI_R1=2.5,RI_R2=.04,RI_ETA=8.0e11,riG=null;
+function riI(){return .5*RI_M1*RI_R1*RI_R1}
+function riT(L){return Math.sqrt(8*Math.PI*riI()*L/(RI_ETA*Math.pow(RI_R2,4)))}
+EXPS.push({id:'rigidity',name:['معامل الصلابة','Modulus of Rigidity'],ratio:1.25,
+ ctl:[{id:'L',label:['طول السلك (سم)','Wire length (cm)'],type:'select',opts:[['40','40'],['60','60'],['80','80'],['100','100']],val:60}],
+ btns:[[['لفّ وسيب','Twist and release'],'twist'],[['سجّل','Record'],'rec'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.ang===undefined){s.ang=0;s.t=0;s.run=false;s.sw=0;s.t20=null;s.rows=[];s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.ang=0;s.t=0;s.run=false;s.sw=0;s.t20=null;s.rows=[];s.hint='';return}
+  if(a==='twist'){s.ang=.35;s.t=0;s.run=true;s.sw=0;s.t20=null;s.hint=tr('عدّ 20 ذبذبة كاملة.','Counting 20 complete oscillations.');return}
+  if(a==='rec'){if(s.t20==null){s.hint=tr('سيب السلك يلف 20 مرة الأول.','Let it make 20 oscillations first.');return}
+   var L=p.L;
+   if(s.rows.some(function(q){return q.L===L})){s.hint=tr('الطول ده مسجل، جرّب طول تاني.','That length is recorded, try another.');return}
+   s.rows.push({L:L,T:s.t20/20});s.t20=null;s.hint='';return}
+ },
+ step:function(s,p,dt){
+  if(!s.run)return;
+  var T=riT(p.L),SP=3;
+  s.t+=dt*SP;
+  s.ang=.35*Math.cos(2*Math.PI*s.t/T);
+  var n=Math.floor(s.t/T*2);
+  if(n>s.sw){s.sw=n}
+  if(s.t>=20*T){s.t20=20*T;s.run=false;s.ang=0}
+ },
+ reads:function(s,p){
+  var T=riT(p.L),n=s.rows.length,eta=null,slope=null;
+  if(n>=2){var sx=0,sy=0,sxx=0,sxy=0;
+   s.rows.forEach(function(q){var tt=q.T*q.T;sx+=q.L;sy+=tt;sxx+=q.L*q.L;sxy+=q.L*tt});
+   slope=(n*sxy-sx*sy)/(n*sxx-sx*sx);
+   if(slope>0)eta=8*Math.PI*riI()/(slope*Math.pow(RI_R2,4))}
+  return [[tr('طول السلك L','Wire length L'),f(p.L,0),'cm'],
+   [tr('الزمن الدوري T','Period T'),f(T,3),'s'],
+   [tr('الزمن لـ20 ذبذبة','Time for 20'),s.t20==null?'...':f(s.t20,2),'s'],
+   [tr('العدد','Count'),String(Math.min(20,s.sw)),''],
+   [tr('عزم القصور I','Moment of inertia I'),f(riI(),1),'g·cm²'],
+   [tr('الميل (T² مع L)','Slope T² vs L'),slope==null?'...':f(slope,5),'s²/cm'],
+   [tr('معامل الصلابة η','Modulus of rigidity η'),eta==null?'...':(eta/1e11).toFixed(2)+'e11',tr('داين/سم²','dyn/cm²')]]},
+ touch:{down:function(s,p,x,y){var g=riG;if(!g||s.run)return;
+   if(Math.abs(x-g.cx)<70&&Math.abs(y-g.cy)<40){s.drag={x:x,a:s.ang}}},
+  move:function(s,p,x,y){var g=riG;if(!s.drag||!g)return;s.ang=Math.max(-.6,Math.min(.6,s.drag.a+(x-s.drag.x)*.004))},
+  up:function(s,p,x,y){if(s.drag&&Math.abs(s.ang)>.08){s.t=0;s.run=true;s.sw=0;s.t20=null;s.hint=tr('عدّ 20 ذبذبة كاملة.','Counting 20 complete oscillations.')}s.drag=null},
+  cancel:function(s,p){s.drag=null}},
+ draw:function(c,W,H,s,p){
+  grid(c,W,H);
+  var cx=W*.40,top=H*.06,cy=H*.34,rad=W*.13;
+  riG={cx:cx,cy:cy};
+  c.strokeStyle='#cfe0dd';c.lineWidth=1.6;c.beginPath();c.moveTo(cx,top);c.lineTo(cx,cy-10);c.stroke();
+  c.fillStyle='#3b4650';c.fillRect(cx-30,top-6,60,7);
+  c.save();c.translate(cx,cy);c.rotate(s.ang);
+  c.fillStyle='rgba(63,179,164,.30)';c.strokeStyle=MINT;c.lineWidth=2.5;
+  c.beginPath();c.ellipse(0,0,rad,rad*.34,0,0,7);c.fill();c.stroke();
+  c.restore();
+  txt(c,tr('أسطوانة','cylinder'),cx,cy+34,MUT,9);
+  txt(c,'m₁ = 200 g   r₁ = 2.5 cm',cx,cy+50,INK,9);
+  txt(c,'L = '+f(p.L,0)+' cm',cx+rad+16,cy-6,GOLD2,10,'left');
+  txt(c,'n = '+Math.min(20,s.sw)+' / 20',cx,cy+70,s.run?GOLD2:MINT,11);
+  var gx=W*.60,gy=H*.14,gw=W*.32,gh=H*.30;
+  c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1.5;c.beginPath();c.moveTo(gx,gy);c.lineTo(gx,gy+gh);c.lineTo(gx+gw,gy+gh);c.stroke();
+  var Lmax2=110,t2max=.9;
+  for(var i=0;i<s.rows.length;i++){var q=s.rows[i];c.fillStyle=GOLD2;c.beginPath();c.arc(gx+gw*(q.L/Lmax2),gy+gh*(1-(q.T*q.T)/t2max),4.5,0,7);c.fill()}
+  txt(c,'T² (s²)',gx-2,gy-6,MUT,8.5,'right');txt(c,'L (cm)',gx+gw/2,gy+gh+15,MUT,8.5);
+  var tx=W*.10,ty=H*.60,tw=W*.80,rh=16;
+  c.fillStyle='rgba(255,255,255,.04)';c.fillRect(tx,ty,tw,rh*4);
+  c.strokeStyle='rgba(255,255,255,.16)';c.lineWidth=1;c.strokeRect(tx,ty,tw,rh*4);
+  var c1=tx+tw*.25,c2=tx+tw*.62,c3=tx+tw*.88;
+  txt(c,'L (cm)',c1,ty+12,GOLD2,9);txt(c,'T (s)',c2,ty+12,GOLD2,9);txt(c,'T² (s²)',c3,ty+12,GOLD2,9);
+  for(var j=1;j<=3;j++){var rr=s.rows[s.rows.length-j];if(!rr)break;var yy=ty+rh*(j+1);
+   txt(c,f(rr.L,0),c1,yy,INK,9.5);txt(c,f(rr.T,3),c2,yy,INK,9.5);txt(c,f(rr.T*rr.T,4),c3,yy,INK,9.5)}
+  if(s.hint)txt(c,s.hint,W/2,H-32,'#ff9d8a',tr(9.2,8.8));
+  txt(c,'η = 8π I L / T² r⁴',W/2,H-12,GOLD2,10.5);
+ },
+ });
+EXPL.rigidity={ar:['<p>لو علّقنا أسطوانة بسلك ولفيناها شوية وسيبناها، بتتذبذب حول محورها بزمن دوري:</p><div class="formula">T = 2π √(I L / c)</div><p>و c = πηr⁴/2L، فبالتالي:</p><div class="formula">η = 8π I L / T² r⁴</div>','وزن الأسطوانة m₁ وقس نصف قطرها r₁ واحسب I = ½m₁r₁². قس نصف قطر السلك r₂ بالميكرومتر وطوله L. لفّ الأسطوانة زاوية صغيرة وسيبها، وقيس زمن 20 ذبذبة كاملة، وكرر بأطوال مختلفة. ارسم T² مع L واحسب η من الميل.'],en:['<p>A cylinder hung from a wire, twisted slightly and released, oscillates about its axis with period:</p><div class="formula">T = 2π √(I L / c)</div><p>with c = πηr⁴/2L, so:</p><div class="formula">η = 8π I L / T² r⁴</div>','Weigh the cylinder m₁, measure its radius r₁ and find I = ½m₁r₁². Measure the wire radius r₂ with the micrometer and its length L. Twist the cylinder through a small angle, release it, and time 20 complete oscillations; repeat for different lengths. Plot T² against L and get η from the slope.']};
+/* ---- 19. قرص لي: توصيل موصل رديء ---- */
+var LE_M=500,LE_C=.09,LE_D=1.0,LE_R=5.0,LE_T1=98,LE_T2=92,LE_TR=25;
+function leA(){return Math.PI*LE_R*LE_R}
+function leRate(){return .0004*leA()*(LE_T1-LE_T2)/(LE_M*LE_C*LE_D)}
+EXPS.push({id:'lee',name:['قرص لي','Lee\'s Disc'],ratio:1.25,
+ ctl:[],
+ btns:[[['بخار','Steam on'],'heat'],[['سجّل T1 وT2','Record T1, T2'],'rec'],[['ابدأ التبريد','Start cooling'],'cool'],[['سجّل نقطة','Record point'],'point'],[['إعادة','Reset'],'reset']],
+ reset:function(s,p){if(s.th===undefined){s.th=LE_TR;s.t=0;s.steady=false;s.rec=false;s.cooling=false;s.pts=[];s.hint=''}s.drag=null},
+ act:function(s,p,a){
+  if(a==='reset'){s.th=LE_TR;s.t=0;s.steady=false;s.rec=false;s.cooling=false;s.pts=[];s.hint='';return}
+  if(a==='heat'){s.on=true;s.cooling=false;s.pts=[];s.hint=tr('استنى لحد الحالة المستقرة (T1 وT2 ثابتين).','Wait for steady state (T1 and T2 constant).');return}
+  if(a==='rec'){if(!s.steady){s.hint=tr('لسه مش مستقر، استنى.','Not steady yet, wait.');return}
+   s.rec=true;s.hint=tr('شيل القرص وسخّن فوق T2 بحوالي 10°.','Remove the disc and heat it about 10° above T2.');return}
+  if(a==='cool'){if(!s.rec){s.hint=tr('سجّل T1 وT2 الأول.','Record T1 and T2 first.');return}
+   s.th=LE_T2+10;s.t=0;s.cooling=true;s.on=false;s.pts=[];s.hint=tr('سجّل كل 30 ثانية لحد 20° تحت T2.','Record every 30 s down to 20° below T2.');return}
+  if(a==='point'){if(!s.cooling){s.hint=tr('ابدأ التبريد الأول.','Start the cooling first.');return}
+   var last=s.pts[s.pts.length-1];
+   if(last&&Math.abs(last.t-s.t)<25){s.hint=tr('استنى 30 ثانية بين القياسين.','Wait 30 s between readings.');return}
+   s.pts.push({t:s.t,th:s.th});s.hint='';return}
+ },
+ step:function(s,p,dt){
+  if(s.on){s.th=Math.min(LE_T1,s.th+dt*14);
+   if(s.th>LE_T1-.2){s.th=LE_T1;s.steady=true}}
+  if(s.cooling){s.t+=dt*60;
+   s.th=Math.max(LE_TR,s.th-leRate()*dt*60);}
+ },
+ reads:function(s,p){
+  var n=s.pts.length,rate=null,K=null;
+  if(n>=2){var a=s.pts[n-2],b=s.pts[n-1];if(b.t>a.t){rate=(a.th-b.th)/(b.t-a.t);
+    if(rate>0)K=(LE_M*LE_C*rate*LE_D)/(leA()*(LE_T1-LE_T2))}}
+  return [[tr('T1 (البخار)','T1 (steam)'),s.rec?f(LE_T1,1):'...','°C'],
+   [tr('T2 (القرص)','T2 (disc)'),s.rec?f(LE_T2,1):'...','°C'],
+   [tr('حرارة القرص','Disc temperature'),f(s.th,1),'°C'],
+   [tr('السماكة d','Thickness d'),f(LE_D,2),'cm'],
+   [tr('المساحة A','Area A'),f(leA(),1),'cm²'],
+   [tr('معدل التبريد','Cooling rate'),rate==null?'...':f(rate,5),'°C/s'],
+   [tr('التوصيل K','Conductivity K'),K==null?'...':f(K,5),tr('كالوري/سم.ث.°','cal/cm·s·°C')]]},
+ touch:{down:function(s,p,x,y){},move:function(s,p,x,y){},up:function(s,p,x,y){},cancel:function(s,p){}},
+ draw:function(c,W,H,s,p){
+  grid(c,W,H);
+  var cx=W*.34,cy=H*.12,dw=W*.26;
+  c.fillStyle='rgba(214,150,90,.55)';c.fillRect(cx-dw/2,cy,dw,12);
+  txt(c,tr('قرص نحاسي علوي','upper brass disc'),cx,cy-8,MUT,9);
+  c.fillStyle='rgba(120,140,160,.45)';c.fillRect(cx-dw/2,cy+12,dw,9);
+  txt(c,tr('القرص العازل d','insulator d'),cx+dw/2+8,cy+20,MUT,9,'left');
+  c.fillStyle='rgba(214,150,90,.55)';c.fillRect(cx-dw/2,cy+21,dw,12);
+  txt(c,tr('قرص سفلي','lower disc'),cx,cy+48,MUT,9);
+  c.strokeStyle='#ff8a7a';c.lineWidth=2;c.beginPath();c.moveTo(cx-dw/2-14,cy+2);c.lineTo(cx-dw/2-14,cy+31);c.stroke();
+  txt(c,'T1',cx-dw/2-20,cy+8,GOLD2,9,'right');txt(c,'T2',cx-dw/2-20,cy+28,GOLD2,9,'right');
+  txt(c,f(s.th,1)+'°',cx,cy+70,GOLD2,12);
+  var gx=W*.12,gy=H*.42,gw=W*.76,gh=H*.26;
+  c.strokeStyle='rgba(255,255,255,.35)';c.lineWidth=1.5;c.beginPath();c.moveTo(gx,gy);c.lineTo(gx,gy+gh);c.lineTo(gx+gw,gy+gh);c.stroke();
+  var tmax=Math.max(120,(s.pts.length?s.pts[s.pts.length-1].t*1.15:120)),thmin=Math.min(60,Math.floor((s.th-25)/5)*5),thmax=Math.max(105,Math.ceil(s.th/5)*5);
+  for(var i=0;i<s.pts.length;i++){var q=s.pts[i];
+   var px=gx+gw*Math.min(1,q.t/tmax),py=gy+gh*(1-(Math.min(q.th,thmax)-thmin)/(thmax-thmin));
+   c.fillStyle=GOLD2;c.beginPath();c.arc(px,py,4,0,7);c.fill();
+   if(i){var q0=s.pts[i-1];c.strokeStyle=MINT;c.lineWidth=1.6;c.beginPath();
+    c.moveTo(gx+gw*Math.min(1,q0.t/tmax),gy+gh*(1-(Math.min(q0.th,thmax)-thmin)/(thmax-thmin)));c.lineTo(px,py);c.stroke()}}
+  txt(c,'t (s)',gx+gw-24,gy+gh-6,MUT,9);txt(c,'T (°C)',gx-2,gy-6,MUT,9,'right');
+  txt(c,'m = 500 g   c = 0.09   d = 1.0 cm   r = 5 cm',W/2,gy+gh+22,INK,9);
+  if(s.hint)txt(c,s.hint,W/2,H-32,'#ff9d8a',tr(9.2,8.8));
+  txt(c,'K = m·c·(dT/dt)·d / A(T1 − T2)',W/2,H-12,GOLD2,10);
+ },
+ });
+EXPL.lee={ar:['<p>في الحالة المستقرة، الحرارة اللي بتعدي من القرص العازل بتساوي الحرارة اللي بيفقدها القرص النحاسي السفلي بالحمل والاشعاع:</p><div class="formula">K·A·(T1 − T2)/d = m·c·(dT/dt)</div><div class="formula">K = m·c·(dT/dt)·d / A(T1 − T2)</div><p>وده اللي بيخلينا نقيس توصيل موصل رديء من غير فقد كبير.</p>','وزن القرص النحاسي (m)، قس نصف قطر القرص العازل وسماكته d واحسب A = πr². شغّل البخار واستنى الحالة المستقرة (تغيّر أقل من 0.5° في 10 دقايق) وسجّل T1 وT2. شيل القرص العازل وسخّن القرص العلوي لحد ما يزيد 10° عن T2، وبعدين سيبه يبرد في الهوا من غير مروحة، وسجّل الحرارة كل 30 ثانية لحد 20° تحت T2. ارسم T مع t وخد الميل عند T2.'],en:['<p>At steady state the heat conducted through the insulator equals the heat the lower brass disc loses to the surroundings:</p><div class="formula">K·A·(T1 − T2)/d = m·c·(dT/dt)</div><div class="formula">K = m·c·(dT/dt)·d / A(T1 − T2)</div><p>That is how a poor conductor is measured without large losses.</p>','Weigh the brass disc (m), measure the insulator radius and thickness d and find A = πr². Run the steam and wait for steady state (under 0.5° change in 10 minutes), then record T1 and T2. Remove the insulator, heat the upper disc to about 10° above T2, let it cool in still air (no fanning), and record the temperature every 30 s down to 20° below T2. Plot T against t and take the slope at T2.']};
+/* ================= المحرك ================= */
+var VID={};
+function openHow(id){var src=VID[id];if(!src)return;closeHow();
+ var d=document.createElement('div');d.className='vb';d.id='vb';
+ d.innerHTML='<div class="vbi"><video controls playsinline preload="auto" poster="'+src.replace('.mp4','.jpg')+'"><source src="'+src+'" type="video/mp4"></video><button type="button" class="vx">'+tr('إغلاق','Close')+'</button></div>';
+ document.body.appendChild(d);
+ d.addEventListener('click',function(ev){if(ev.target===d)closeHow()});
+ d.querySelector('.vx').onclick=closeHow;
+ try{d.querySelector('video').play().catch(function(){})}catch(e){}}
+function closeHow(){var d=document.getElementById('vb');if(!d)return;var v=d.querySelector('video');try{v.pause()}catch(e){}d.remove()}
+var nav=document.getElementById('nav'),main=document.getElementById('main');
+var cur=null,cvs,ctx,state={},params={},raf=0,last=0,sizeW=0,sizeH=0,dpr=1;
+
+EXPS.forEach(function(e){var b=document.createElement('button');b.textContent=L(e.name);b.dataset.id=e.id;b.onclick=function(){go(e.id)};nav.appendChild(b)});
+
+function go(id,keep){var e=EXPS.filter(function(x){return x.id===id})[0]||EXPS[0];cur=e;try{history.replaceState(null,'','#'+e.id)}catch(err){}
+ Array.prototype.forEach.call(nav.children,function(b){b.classList.toggle('on',b.dataset.id===e.id);if(b.dataset.id===e.id&&b.scrollIntoView)b.scrollIntoView({inline:'center',block:'nearest'})});
+ var old=params;params={};e.ctl.forEach(function(c){params[c.id]=(keep&&old[c.id]!=null)?old[c.id]:c.val});if(!S[e.id])S[e.id]={};state=S[e.id];
+ var h='<section class="card"><div class="chd"><h2>'+L(e.name)+'</h2>'+(VID[e.id]?'<button type="button" class="how" id="how">'+tr('شوف إزاي','See how')+'</button>':'')+'</div><canvas id="cv"></canvas><div id="ctls"></div>';
+ if(e.btns){h+='<div class="btns">'+e.btns.map(function(b,i){return '<button data-a="'+b[1]+'">'+L(b[0])+'</button>'}).join('')+'</div>'}
+ h+='</section><section class="card"><div class="reads" id="reads"></div></section><section class="card ex"><h2>'+tr('الشرح والقانون','Explanation and formula')+'</h2>'+EXPL[e.id][lang][0]+'<div class="try">'+tr('جرّب: ','Try this: ')+EXPL[e.id][lang][1]+'</div></section>';
+ main.innerHTML=h;cvs=document.getElementById('cv');ctx=cvs.getContext('2d');
+ if(e.touch){cvs.style.touchAction='none';
+  var CP=function(ev){var r=cvs.getBoundingClientRect();return{x:(ev.clientX-r.left)*((sizeW||r.width)/(r.width||1)),y:(ev.clientY-r.top)*((sizeH||r.height)/(r.height||1))}};
+  cvs.addEventListener('pointerdown',function(ev){ev.preventDefault();try{cvs.setPointerCapture(ev.pointerId)}catch(_){}var q=CP(ev);e.touch.down(state,params,q.x,q.y)});
+  cvs.addEventListener('pointermove',function(ev){if(!state.drag)return;var q=CP(ev);e.touch.move(state,params,q.x,q.y)});
+  cvs.addEventListener('pointerup',function(ev){var q=CP(ev);e.touch.up(state,params,q.x,q.y)});
+  cvs.addEventListener('pointercancel',function(){if(e.touch.cancel)e.touch.cancel(state,params)});}
+ var hb=document.getElementById('how');if(hb)hb.onclick=function(){openHow(e.id)};
+ var box=document.getElementById('ctls');
+ e.ctl.forEach(function(c){var d=document.createElement('div');d.className='ctl';
+  if(c.type==='select'){d.innerHTML='<div class="row"><span>'+L(c.label)+'</span></div><select id="c_'+c.id+'">'+c.opts.map(function(o){return '<option value="'+o[1]+'"'+(o[1]===params[c.id]?' selected':'')+'>'+L(o[0])+'</option>'}).join('')+'</select>';
+   box.appendChild(d);d.querySelector('select').onchange=function(ev){var v=parseFloat(ev.target.value);params[c.id]=v;var l=e.link&&e.link(params,c.id,v);if(l)Object.keys(l).forEach(function(k){params[k]=l[k];syncCtl(k)});changed()}}
+  else{d.innerHTML='<div class="row"><span>'+L(c.label)+'</span><b id="o_'+c.id+'"></b></div><input type="range" id="c_'+c.id+'" min="'+c.min+'" max="'+c.max+'" step="'+c.step+'" value="'+params[c.id]+'">';
+   box.appendChild(d);d.querySelector('input').oninput=function(ev){params[c.id]=parseFloat(ev.target.value);syncCtl(c.id);if(e.id==='archimedes'&&c.id==='rhoO'){var sel=document.getElementById('c_obj');if(sel)sel.value='0';params.obj=0}changed()};syncCtl(c.id)}});
+ Array.prototype.forEach.call(main.querySelectorAll('.btns button'),function(b){b.onclick=function(){var a=b.dataset.a;if(a==='reset'&&!e.act){e.reset(state,params)}else if(e.act){e.act(state,params,a)}else{e.reset(state,params)}if(a==='reset'&&e.act){e.act(state,params,a)}};});
+ if(e.btns&&e.btns[0][1]==='reset'&&!e.act){}
+ e.reset(state,params);resize();window.scrollTo({top:0});}
+
+function syncCtl(id){var c=cur.ctl.filter(function(x){return x.id===id})[0];if(!c||c.type==='select')return;var el=document.getElementById('c_'+id),o=document.getElementById('o_'+id);if(el)el.value=params[id];if(o)o.textContent=f(params[id],c.d)+(L(c.unit)?' '+L(c.unit):'')}
+function changed(){cur.reset(state,params);}
+
+function resize(){if(!cvs)return;var w=cvs.clientWidth||320;dpr=Math.min(window.devicePixelRatio||1,2.5);sizeW=w;sizeH=Math.round(w*cur.ratio);cvs.width=Math.round(sizeW*dpr);cvs.height=Math.round(sizeH*dpr);cvs.style.height=sizeH+'px'}
+window.addEventListener('resize',resize);
+
+function readsRender(){var r=cur.reads(state,params),el=document.getElementById('reads');if(!el)return;
+ if(el.children.length!==r.length){el.innerHTML=r.map(function(){return '<div class="rd"><small></small><b></b><span></span></div>'}).join('')}
+ r.forEach(function(q,i){var d=el.children[i];d.children[0].textContent=q[0];var b=d.children[1];b.textContent=q[1];b.className=(q[1]!=='...'&&/[^\d.\s−∞\-]/.test(q[1]))?'t':'';d.children[2].textContent=q[2]})}
+
+function loop(ts){raf=requestAnimationFrame(loop);if(!cur)return;var dt=Math.min(.05,(ts-last)/1000||0);last=ts;
+ cur.step(state,params,dt);ctx.setTransform(dpr,0,0,dpr,0,0);ctx.direction='ltr';ctx.clearRect(0,0,sizeW,sizeH);cur.draw(ctx,sizeW,sizeH,state,params);
+ if(!loop.n)loop.n=0;loop.n++;if(loop.n%4===0)readsRender()}
+
+var UI={
+ wa:['واتساب','WhatsApp'],
+ lq:['عايز تعمل التجارب عربي ولا إنجليزي؟','Do you want the experiments in Arabic or English?'],
+ hero:['تجارب المعمل الأساسية بس، كل واحدة بشرح عربي وقانونها جنبها.','Just the essential lab experiments, each with a short explanation and its formula beside it.'],
+ h1:['معمل الفيزياء','Physics Lab'],
+ sub:['تجارب بتتعمل في المعمل فعلاً. غيّر القيم وشوف النتيجة قدامك.','The experiments from the first-year lab. Change the values and watch the physics respond.'],
+ fb:['اقتراح أو شكوى','Suggestion or complaint'],
+ fmsg:['رسالتك','Your message'],
+ fname:['اسمك (اختياري)','Your name (optional)'],
+ fsend:['إرسال','Send'],
+ fclose:['إغلاق','Close'],
+ title:['معمل الفيزياء | تجارب تفاعلية بالعربي','Physics Lab | Interactive experiments'],
+ gh:['أهلاً بيك في المعمل','Welcome to the lab'],
+ gp:['اكتب اسمك الأول عشان تدخل. الاسم بس هو اللي بيتسجل.','Enter your name to continue. Only your name is recorded.'],
+ gb:['ادخل المعمل','Enter the lab'],
+ desc:['معمل فيزياء تفاعلي بالعربي: البندول، قانون أوم، مقاومة السلك، قانون هوك، أرخميدس، العدسات والمرايا، والمستوى المائل. غيّر القيم وشوف الفيزياء بتتغير.','An interactive physics lab: simple pendulum, Ohm\'s law, resistance of a wire, Hooke\'s law, Archimedes\' principle, lenses and mirrors, and the inclined plane. Change the values and watch the physics respond.']
+};
+function applyLang(redraw){
+ var gi=document.getElementById('gname');if(gi)gi.placeholder=L(['اسمك','Your name']);
+ var de=document.documentElement;de.lang=lang;de.dir=lang==='en'?'ltr':'rtl';
+ document.title=L(UI.title);var md=document.querySelector('meta[name=description]');if(md)md.setAttribute('content',L(UI.desc));
+ Array.prototype.forEach.call(document.querySelectorAll('[data-t]'),function(el){el.textContent=L(UI[el.dataset.t])});
+ Array.prototype.forEach.call(document.querySelectorAll('#lang button,.gl'),function(b){b.classList.toggle('on',b.dataset.l===lang)});
+ Array.prototype.forEach.call(nav.children,function(b){var e=EXPS.filter(function(x){return x.id===b.dataset.id})[0];b.textContent=L(e.name)});
+ if(redraw&&cur)go(cur.id,true)}
+Array.prototype.forEach.call(document.querySelectorAll('#lang button,.gl'),function(b){b.onclick=function(){if(b.dataset.l===lang)return;lang=b.dataset.l;try{localStorage.setItem('plang',lang)}catch(e){}applyLang(true)}});
+window.addEventListener('hashchange',function(){var i=(location.hash||'').slice(1);if(i&&cur&&i!==cur.id)go(i)});window.__phys={go:go,params:function(){return params},state:function(){return state},setParam:function(k,v){params[k]=v;syncCtl(k);changed()},reads:function(){return cur.reads(state,params)},act:function(a){var b=main.querySelector('[data-a="'+a+'"]');if(b)b.click()},hk:function(){return hkG},size:function(){return [sizeW,sizeH]}};
+applyLang(false);
+go((location.hash||'').slice(1)||EXPS[0].id);
+raf=requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
